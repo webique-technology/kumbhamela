@@ -772,3 +772,518 @@
         }
     }
 }
+
+
+// car rental service page
+.cr-info-section {
+    padding: 64px 0;
+    background-color: #ffffff;
+
+    &.cr-regulations-section {
+        background-color: #fff9f4;
+        border-top: 1px solid #ffe6d1;
+        border-bottom: 1px solid #ffe6d1;
+    }
+
+    .cr-section-header {
+        max-width: 780px;
+        margin: 0 auto 44px;
+        text-align: center;
+
+        .cr-subtitle {
+            display: inline-block;
+            font-size: 15px;
+            font-weight: 600;
+            color: #f37021;
+            letter-spacing: 0.4px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .cr-title {
+            font-size: clamp(24px, 3vw, 36px);
+            font-weight: 700;
+            color: #1a1a1a;
+            line-height: 1.25;
+            margin-bottom: 12px;
+        }
+
+        .cr-desc {
+            font-size: 15.5px;
+            line-height: 1.65;
+            color: #555555;
+            margin: 0;
+        }
+    }
+
+    /* Grid 1: Service Models (3 cols desktop -> 2 cols tablet -> 1 col mobile) */
+    .cr-models-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+
+        @media (max-width: 991px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 640px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .cr-model-card {
+        background: #ffffff;
+        border: 1px solid #ececec;
+        border-top: 4px solid #f37021;
+        border-radius: 12px;
+        padding: 26px 24px;
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.04);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        display: flex;
+        flex-direction: column;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(243, 112, 33, 0.12);
+        }
+
+        .cr-model-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background-color: #fff1e6;
+            color: #f37021;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .cr-model-heading {
+            font-size: 19px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+        }
+
+        .cr-model-details {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            li {
+                display: flex;
+                align-items: flex-start;
+                gap: 10px;
+                font-size: 14px;
+                line-height: 1.55;
+                color: #4a4a4a;
+
+                strong {
+                    color: #1f1f1f;
+                    font-weight: 600;
+                }
+            }
+
+            .cr-detail-dot {
+                flex-shrink: 0;
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background-color: #f37021;
+                margin-top: 7px;
+            }
+        }
+    }
+
+    /* Grid 2: Regulations & Billing Transparency (2 cols desktop -> 1 col mobile) */
+    .cr-two-col-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+
+        @media (max-width: 767px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .cr-compliance-card,
+    .cr-notice-card {
+        background: #ffffff;
+        border: 1px solid #eaeaea;
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover {
+            border-color: #f37021;
+            box-shadow: 0 8px 24px rgba(243, 112, 33, 0.08);
+        }
+
+        .cr-card-top {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .cr-check-badge,
+        .cr-alert-badge {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .cr-check-badge {
+            background-color: #e8f7ee;
+            color: #198754;
+        }
+
+        .cr-alert-badge {
+            background-color: #fff0e5;
+            color: #f37021;
+        }
+
+        .cr-card-title {
+            font-size: 17.5px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin: 0;
+            line-height: 1.35;
+        }
+
+        .cr-card-body {
+            font-size: 14.5px;
+            line-height: 1.65;
+            color: #555555;
+            margin: 0;
+        }
+    }
+
+    .cr-notice-card {
+        border-left: 4px solid #f37021;
+    }
+
+    @media (max-width: 575px) {
+        padding: 44px 0;
+
+        .cr-section-header {
+            margin-bottom: 28px;
+        }
+
+        .cr-model-card,
+        .cr-compliance-card,
+        .cr-notice-card {
+            padding: 20px 18px;
+        }
+    }
+}
+
+// hotel reservation css
+.hr-section {
+    background-color: #ffffff;
+
+    &.hr-policies-sec {
+        background-color: #fff9f4;
+        border-top: 1px solid #ffe5d0;
+        border-bottom: 1px solid #ffe5d0;
+    }
+
+    .hr-badge-label {
+        font-size: 14px;
+        font-weight: 700;
+        color: #f37021;
+        letter-spacing: 0.6px;
+        text-transform: uppercase;
+        background-color: #fff1e6;
+        padding: 5px 14px;
+        border-radius: 50px;
+    }
+
+    .hr-sec-title {
+        font-size: clamp(24px, 3vw, 35px);
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.25;
+    }
+
+    .hr-sec-desc {
+        font-size: 15.5px;
+        line-height: 1.65;
+        color: #555555;
+    }
+
+    /* Section 1: Hotel Categories Comparison Table */
+    .hr-table-wrapper {
+        background: #ffffff;
+        border: 1px solid #ececec;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 8px 26px rgba(0, 0, 0, 0.04);
+    }
+
+    .hr-category-table {
+        min-width: 780px;
+
+        thead {
+
+            th {
+                color: #ffffff;
+                background-color: #f37021 !important;
+                font-size: 14px;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.4px;
+                padding: 16px 18px;
+                border: none;
+                white-space: nowrap;
+            }
+        }
+
+        tbody {
+            tr {
+                transition: background-color 0.2s ease;
+
+                &:hover {
+                    background-color: #fffaf6;
+                }
+
+                td {
+                    padding: 18px;
+                    border-bottom: 1px solid #f0f0f0;
+                    vertical-align: middle;
+                }
+
+                &:last-child td {
+                    border-bottom: none;
+                }
+            }
+        }
+
+        .hr-tier-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background-color: #fff1e6;
+            color: #f37021;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .hr-cat-name {
+            font-size: 16.5px;
+            font-weight: 700;
+            color: #1a1a1a;
+            min-width: 170px;
+        }
+
+        .hr-cell-text {
+            font-size: 14.5px;
+            line-height: 1.55;
+            color: #4a4a4a;
+        }
+
+        .hr-meal-tag {
+            font-size: 13.5px;
+            font-weight: 500;
+            line-height: 1.45;
+            color: #8a3b08;
+            background-color: #fff3e8;
+            border: 1px solid #ffd8ba;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+    }
+
+    /* Section 2: Split Sticky Layout for Policies */
+    .hr-sticky-intro {
+        @media (min-width: 992px) {
+            position: sticky;
+            top: 100px;
+        }
+    }
+
+    .hr-policy-row {
+        background: #ffffff;
+        border: 1px solid #eadfd6;
+        border-left: 4px solid #f37021;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover {
+            transform: translateX(4px);
+            box-shadow: 0 8px 22px rgba(243, 112, 33, 0.1);
+        }
+
+        .hr-policy-num {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background-color: #f37021;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+
+    /* Section 3: 4-Card Tariff Transparency Strip */
+    .hr-tariff-card {
+        background: #ffffff;
+        border: 1px solid #eaeaea;
+        border-top: 4px solid #f37021;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(243, 112, 33, 0.12);
+        }
+
+        .hr-tariff-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background-color: #fff0e5;
+            color: #f37021;
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+        .hr-tariff-step {
+            font-size: 13px;
+            font-weight: 700;
+            color: #b0b0b0;
+            letter-spacing: 0.5px;
+        }
+    }
+
+    .hr-item-heading {
+        font-size: 17px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+    }
+
+    .hr-item-text {
+        font-size: 14.5px;
+        line-height: 1.65;
+        color: #555555;
+    }
+}
+
+// holiday packages
+.hp-editorial-sec {
+    background-color: #ffffff;
+
+    &.hp-process-sec {
+        background-color: #fff9f4;
+        border-top: 1px solid #ffe6d2;
+        border-bottom: 1px solid #ffe6d2;
+    }
+
+    .hp-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: #f37021;
+        letter-spacing: 0.6px;
+        text-transform: uppercase;
+    }
+
+    .hp-heading {
+        font-size: clamp(24px, 3vw, 35px);
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.25;
+    }
+
+    .hp-body-copy {
+        font-size: 15.5px;
+        line-height: 1.78;
+        color: #4a4a4a;
+    }
+
+    /* Section 1: Editorial Chapters */
+    .hp-chapter-block {
+        border-bottom: 1px solid #ececec;
+
+        &.hp-chapter-last {
+            border-bottom: none;
+        }
+    }
+
+    .hp-chapter-tag {
+        font-size: 13px;
+        font-weight: 700;
+        color: #f37021;
+        letter-spacing: 1px;
+    }
+
+    .hp-chapter-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+    }
+
+    /* Section 2: Sequential Editorial Stages */
+    .hp-stage-item {
+        border-top: 3px solid #f37021;
+    }
+
+    .hp-stage-num {
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: #f37021;
+    }
+
+    .hp-stage-title {
+        font-size: 19px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+    }
+
+    /* Section 3: Two-Column Editorial Split */
+    .hp-col-divider {
+        @media (min-width: 992px) {
+            border-right: 1px solid #e6e6e6;
+        }
+
+        @media (max-width: 991px) {
+            padding-bottom: 24px;
+            border-bottom: 1px solid #ececec;
+        }
+    }
+
+    .hp-col-heading {
+        font-size: 21px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+        position: relative;
+        padding-left: 14px;
+        border-left: 4px solid #f37021;
+    }
+}

@@ -1101,7 +1101,90 @@
         "Corporate Car Rental",
         "Pilgrimage Tours",
         "Group Transportation"
-      ]
+      ],
+      "serviceModels": {
+        "subTitle": "Flexible Booking Options",
+        "title": "Service Models & Use Cases",
+        "description": "Choose a rental model tailored to your itinerary, distance, and travel schedule across India.",
+        "items": [
+          {
+            "rentalType": "Outstation (Round-Trip)",
+            "bestFor": "Multi-day intercity travel, family vacations, and pilgrimage tours",
+            "billingStructure": "Per km rate (with a standard 250–300 km/day minimum limit) + daily driver allowance",
+            "inclusionsAndLiability": "Fuel included; zero vehicle damage liability for passengers"
+          },
+          {
+            "rentalType": "Outstation (One-Way Drop)",
+            "bestFor": "Point-to-point city transfers (e.g., Nashik to Mumbai, Mumbai to Pune, Delhi to Jaipur)",
+            "billingStructure": "Fixed all-inclusive flat fare or single-side distance billing",
+            "inclusionsAndLiability": "Fuel included; tolls and state entry taxes billed as actuals or bundled upfront"
+          },
+          {
+            "rentalType": "Local Hourly Packages",
+            "bestFor": "City business meetings, local sightseeing, shopping, and wedding guest logistics",
+            "billingStructure": "Fixed slabs: 4 Hrs / 40 Km, 8 Hrs / 80 Km, or 12 Hrs / 120 Km",
+            "inclusionsAndLiability": "Fuel included; additional hours or extra kilometers billed at standard slab rates"
+          },
+          {
+            "rentalType": "Airport & Railway Transfers",
+            "bestFor": "Punctual pickups and drops to domestic and international terminals",
+            "billingStructure": "Fixed zone-based flat fare",
+            "inclusionsAndLiability": "Fuel included; complimentary waiting grace period included"
+          },
+          {
+            "rentalType": "Corporate & Group Leasing",
+            "bestFor": "Executive mobility, conferences, and large group movement via Tempo Travellers & Buses",
+            "billingStructure": "Customized daily or monthly retainer packages with extra km/hour slabs",
+            "inclusionsAndLiability": "Dedicated chauffeur-driven fleet with priority support and GST billing"
+          }
+        ]
+      },
+      "regulationsAndPermits": {
+        "subTitle": "Safety & Compliance",
+        "title": "Key Regulations, Permits & Documentation in India",
+        "description": "All Mahakumbh Tours & Travels vehicles adhere strictly to Indian Motor Vehicles Act standards for hassle-free interstate travel.",
+        "items": [
+          {
+            "title": "Commercial Yellow-Plate Compliance",
+            "details": "All chauffeur-driven taxis operate with legally registered commercial yellow number plates and comprehensive passenger insurance."
+          },
+          {
+            "title": "All India Tourist Permit (AITP)",
+            "details": "Our intercity fleet carries valid All India Tourist Permits and updated state border tax clearances to prevent border delays or penalties."
+          },
+          {
+            "title": "FASTag & Electronic Toll Integration",
+            "details": "Every vehicle is equipped with an active FASTag for seamless highway transit, with transparent toll receipts shared at trip completion."
+          },
+          {
+            "title": "Passenger & Booking Documentation",
+            "details": "Customers only need a valid government ID (Aadhaar, Passport, or Voter ID) and booking confirmation—no driving license or security deposit is required for chauffeur-driven rides."
+          }
+        ]
+      },
+      "billingTransparency": {
+        "subTitle": "Transparent Pricing Guide",
+        "title": "Common Hidden Charges to Watch For",
+        "description": "Before booking any cab across India, verify these standard industry billing terms so there are no surprises at the end of your trip.",
+        "items": [
+          {
+            "chargeType": "Garage-to-Garage vs. Point-to-Point Billing",
+            "explanation": "Many traditional operators start the kilometer and hour meter from their depot rather than your pickup location. Always confirm whether billing is point-to-point."
+          },
+          {
+            "chargeType": "Minimum Daily Kilometer Floor",
+            "explanation": "Outstation round-trips carry a standard daily minimum running limit (typically 250 km to 300 km per calendar day), even if actual daily driving is lower."
+          },
+          {
+            "chargeType": "Driver Allowance (Batta) & Night Charges",
+            "explanation": "Outstation trips include a daily driver food/stay allowance (₹300–₹500/day) and night driving fees if traveling between 10:00 PM and 6:00 AM."
+          },
+          {
+            "chargeType": "Inter-State Entry Taxes, Tolls & Parking",
+            "explanation": "Crossing state borders (e.g., Maharashtra to Gujarat, Goa, or Rajasthan) incurs state road taxes, FASTag tolls, and airport/monument parking fees billed at actuals unless booked as an all-inclusive package."
+          }
+        ]
+      }
     }
   },
   "LuxuryCarWeddingCorporate": {
@@ -1180,20 +1263,20 @@
   },
   "HolidayPackages": {
     "meta": {
-      "title": "Domestic & International Holiday Tour Packages",
+      "title": "Holiday Packages & Tour Packages | Domestic & International Tours",
       "description": "Discover custom domestic and international holiday tour packages with Mahakumbh Tours & Travels. Enjoy tailored family vacations, honeymoons, and comprehensive travel support.",
-      "keywords": "Holiday Packages India, Tour Packages, Family Tour, Honeymoon Packages"
+      "keywords": "Holiday Packages India, Tour Packages, Kashmir Tour, Kerala Holiday, Rajasthan Tour, International Tour Packages, Family Vacation"
     },
     "hero": {
       "subTitle": "Explore the World",
       "title": "Holiday Packages"
     },
     "content": {
-      "subTitle": "Custom Itineraries",
+      "subTitle": "Custom门 Itineraries",
       "h1": "Holiday Tour Packages",
       "statText": "All-Inclusive Tour Packages",
-      "descriptionBody": "Discover India's most beautiful destinations alongside premium international paths with our customized holiday packages. We organize seamless family vacations, romantic honeymoon trips, group tours, religious pilgrimages, adventure holidays, and corporate getaways. All packages are systematically bundled to include hassle-free transportation, premium hotel accommodations, verified sightseeing tours, and end-to-end dedicated travel assistance.",
-      "popularDestinations": [
+      "descriptionBody": "Discover India's most beautiful destinations alongside premium international paths with our customized holiday packages. We organize seamless family vacations, romantic honeymoon trips, group tours, religious pilgrimages, adventure holidays, and corporate getaways. All packages are systematically bundled to include hassle-free transportation, premium hotel accommodations, verified sightseeing tours, and end-to-end dedicated support.",
+      "destinations": [
         "Kashmir",
         "Goa",
         "Kerala",
@@ -1202,14 +1285,42 @@
         "North East",
         "Maharashtra",
         "International Tours"
-      ]
+      ],
+      "tourOverview": {
+        "subTitle": "Curated Travel Experiences",
+        "title": "Domestic & International Holiday Tour Packages",
+        "domesticTitle": "Pan-India Leisure & Heritage Circuits",
+        "domesticText": "From the snow-covered valleys of Kashmir and Himachal Pradesh to the tranquil backwaters of Kerala, the royal heritage circuits of Rajasthan, and the coastal retreats of Goa, our domestic holiday packages cover India's most sought-after destinations. Each itinerary is thoughtfully paced to balance iconic sightseeing, cultural exploration, and comfortable transit, ensuring travelers experience the true essence of every region without rushed schedules.",
+        "pilgrimageTitle": "Maharashtra Getaways & Sacred Yatras",
+        "pilgrimageText": "Rooted in Nashik, we also specialize in regional Maharashtra getaways and sacred spiritual circuits, including Jyotirlinga darshan tours, Shirdi–Trimbakeshwar pilgrimages, Ashtavinayak yatras, and Sahyadri hill station escapes. Whether traveling with senior family members or large community groups, our dedicated chauffeurs and pre-arranged temple-side accommodations ensure a peaceful, well-coordinated journey from start to finish.",
+        "internationalTitle": "Global Destinations & International Holidays",
+        "internationalText": "For travelers looking beyond India, our international tour packages span popular destinations such as Dubai, Thailand, Bali, Singapore, Malaysia, Maldives, and European highlights. We handle end-to-end trip planning—including flight coordination, visa guidance, airport transfers, guided city tours, and verified hotel stays—allowing you to enjoy global travel with complete peace of mind."
+      },
+      "planningProcess": {
+        "subTitle": "Seamless Trip Planning",
+        "title": "How We Craft Your Holiday Itinerary",
+        "stepOneTitle": "Destination & Budget Consultation",
+        "stepOneText": "Every tour begins with understanding your preferred destinations, travel dates, group size, hotel category, and pace of travel. Based on these inputs, our travel planners recommend the most practical route and seasonal window so you get maximum value from your trip.",
+        "stepTwoTitle": "Personalized Itinerary & Transparent Quote",
+        "stepTwoText": "Rather than forcing rigid group departures, we build flexible day-by-day itineraries covering private cab transfers, verified hotels, meal plans, and local sightseeing. You receive a clear, itemized quotation detailing all inclusions and optional activities before confirming your booking.",
+        "stepThreeTitle": "Confirmed Bookings & On-Trip Assistance",
+        "stepThreeText": "Once finalized, all hotel vouchers, driver details, and route schedules are shared well ahead of departure. Throughout your holiday, our 24/7 support team stays connected to assist with route adjustments, local recommendations, or any on-ground requirements."
+      },
+      "packageGuidelines": {
+        "subTitle": "Clarity Before You Travel",
+        "title": "Package Inclusions & Essential Booking Guidelines",
+        "inclusionsTitle": "What Every Standard Package Includes",
+        "inclusionsText": "Our all-inclusive tour packages are structured to cover comfortable hotel accommodations with daily breakfast or half-board meal plans, private air-conditioned vehicles with experienced outstation drivers, inter-state permits, highway tolls, parking charges, and planned local sightseeing transfers. Flight tickets, railway reservations, travel insurance, and visa assistance can also be integrated seamlessly upon request.",
+        "guidelinesTitle": "Seasonal Tariffs & Travel Guidelines",
+        "guidelinesText": "Tour package tariffs vary depending on travel season—such as peak summer holidays, Diwali vacations, winter festive weeks, and monsoon retreats—as well as hotel availability and group size. Entrance fees to monuments, ropeway tickets, adventure sports, and personal expenses typically remain outside base package costs unless specifically bundled. Carrying valid government photo identification for all travelers and confirming bookings early during peak holiday months ensures smooth check-ins and preferred room categories."
+      }
     }
   },
   "HotelReservations": {
     "meta": {
-      "title": "Hotel Booking & Reservation Services",
+      "title": "Hotel Reservations Pan India | Budget, Deluxe & Luxury Stays",
       "description": "Book comfortable budget, deluxe, and luxury hotels across India with Mahakumbh Tours & Travels. Get the best accommodation rates for business, family, and pilgrimage stays.",
-      "keywords": "Hotel Booking India, Hotel Reservation, Budget Hotel, Luxury Hotel"
+      "keywords": "Hotel Booking India, Budget Hotels, Luxury Resorts, Family Hotels, Pilgrimage Stays, Corporate Hotel Booking"
     },
     "hero": {
       "subTitle": "Accommodations",
@@ -1220,14 +1331,91 @@
       "h1": "Hotel Reservation Services",
       "statText": "Handpicked Hotels & Resorts",
       "descriptionBody": "Need a comfortable, secure stay during your trip? We offer comprehensive hotel reservation services across India at highly affordable prices. Whether you are traveling for corporate meetings, religious pilgrimages, or sweet family leisure, we help you find and instantly lock in the right accommodation tailored to your budget.",
-      "chooseFrom": [
+      "servicesInclude": [
         "Budget Hotels",
         "Deluxe Hotels",
         "Luxury Hotels",
         "Resorts",
         "Business Hotels",
         "Family Rooms"
-      ]
+      ],
+      "stayCategories": {
+        "subTitle": "Tailored Accommodation Tiers",
+        "title": "Hotel Categories & Meal Plans",
+        "description": "Select from verified properties across India with flexible room configurations and meal plans suited to your itinerary.",
+        "items": [
+          {
+            "category": "Budget & Pilgrimage Stays",
+            "bestFor": "Solo travelers, yatra groups, and overnight transit near temples & stations",
+            "amenities": "Clean AC/Non-AC rooms, 24-hour hot water, Wi-Fi, and easy transport access",
+            "mealPlans": "Available in EP (Room Only) and CP (Room + Breakfast) options"
+          },
+          {
+            "category": "Deluxe & Family Hotels",
+            "bestFor": "Family vacations, weekend getaways, and multi-day sightseeing tours",
+            "amenities": "Spacious rooms, extra bedding, in-house multi-cuisine dining, and secure parking",
+            "mealPlans": "Flexible CP (Breakfast) or MAP (Breakfast + Dinner) family packages"
+          },
+          {
+            "category": "Business & Corporate Hotels",
+            "bestFor": "Corporate executives, conferences, and client visits in metro & Tier-2 cities",
+            "amenities": "High-speed Wi-Fi, work desks, meeting halls, airport transfers, and GST invoices",
+            "mealPlans": "Express breakfast (CP) with corporate billing and flexible cancellation"
+          },
+          {
+            "category": "Luxury Hotels & Resorts",
+            "bestFor": "Leisure retreats, destination celebrations, and premium hospitality experiences",
+            "amenities": "Premium suites, swimming pools, spa & wellness centers, and curated dining",
+            "mealPlans": "Customizable CP, MAP, or AP (All Meals Included) resort packages"
+          }
+        ]
+      },
+      "hotelPolicies": {
+        "subTitle": "Guest Guidelines",
+        "title": "Check-In Rules, ID Policies & Booking Standards",
+        "description": "Review standard Indian hospitality regulations to ensure a smooth, zero-hassle check-in experience at every destination.",
+        "items": [
+          {
+            "title": "Mandatory Government Photo ID",
+            "details": "All adult guests (18+) must carry an original valid government ID (Aadhaar Card, Passport, Voter ID, or Driving License) at check-in. Foreign nationals require a valid Passport and Visa."
+          },
+          {
+            "title": "Standard Check-In & Check-Out Timings",
+            "details": "Hotels generally operate on a 12:00 PM / 2:00 PM check-in and 11:00 AM / 12:00 PM check-out schedule. Early check-in or late check-out depends on room availability."
+          },
+          {
+            "title": "Child & Extra Mattress Policy",
+            "details": "Children under 5 years typically stay complimentary using existing bedding, while older children or additional adults require a paid extra bed or mattress."
+          },
+          {
+            "title": "Property-Specific House Rules",
+            "details": "Local ID acceptance, pet policies, and unmarried couple check-in rules vary by hotel and city; we pre-verify property rules before confirming your voucher."
+          }
+        ]
+      },
+      "bookingTransparency": {
+        "subTitle": "Transparent Tariff Guide",
+        "title": "Common Hidden Charges to Watch For",
+        "description": "Before finalizing any hotel reservation across India, verify these standard billing components so there are no surprises at check-out.",
+        "items": [
+          {
+            "chargeType": "GST Slabs on Room Tariffs",
+            "explanation": "Indian hotel rooms attract tiered GST (typically 12% for tariffs between ₹1,001–₹7,500/night and 18% above ₹7,500/night). Always confirm whether quoted rates include taxes."
+          },
+          {
+            "chargeType": "Early Check-In & Late Check-Out Charges",
+            "explanation": "Arriving early morning (e.g., 6:00 AM) or checking out late evening generally incurs half-day or full-day room charges unless pre-arranged in your booking."
+          },
+          {
+            "chargeType": "Peak Season & Mandatory Gala Supplements",
+            "explanation": "Major pilgrimage festivals, long weekends, and New Year dates often carry peak-season surcharges or mandatory gala dinner fees billed separately by resorts."
+          },
+          {
+            "chargeType": "Incidentals, Heaters & Extra Services",
+            "explanation": "Minibar items, laundry, room heaters in hill stations, and extra tea/coffee orders are settled directly at check-out unless covered under an all-inclusive plan."
+          }
+        ]
+      }
     }
   },
   "VisaServices": {
