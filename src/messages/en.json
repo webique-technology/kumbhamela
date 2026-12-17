@@ -369,7 +369,81 @@
           "Clear checklist for required legal documentation."
         ]
       }
-    }
+    },
+    "servicesList2": [
+      {
+        "title": "Local Taxi Booking",
+        "slug": "local-taxi-booking"
+      },
+      {
+        "title": "Outstation Cabs",
+        "slug": "outstation-cabs"
+      },
+      {
+        "title": "Airport Transfers",
+        "slug": "airport-transfers"
+      },
+      {
+        "title": "One Way Round Trip",
+        "slug": "one-way-round-trip"
+      },
+      {
+        "title": "Corporate Car Rental",
+        "slug": "corporate-car-rental"
+      },
+      {
+        "title": "Pilgrimage Tours",
+        "slug": "pilgrimage-tours"
+      },
+      {
+        "title": "Group Transportation",
+        "slug": "group-transportation"
+      },
+      {
+        "title": "Wedding Cars",
+        "slug": "wedding-cars"
+      },
+      {
+        "title": "Corporate Events",
+        "slug": "corporate-events"
+      },
+      {
+        "title": "VIP Transfers",
+        "slug": "vip-transfers"
+      },
+      {
+        "title": "Airport Pickup",
+        "slug": "airport-pickup"
+      },
+      {
+        "title": "Business Meetings",
+        "slug": "business-meetings"
+      },
+      {
+        "title": "Hotel Transfers",
+        "slug": "hotel-transfers"
+      },
+      {
+        "title": "12 Seat Traveller",
+        "slug": "12-seat-traveller"
+      },
+      {
+        "title": "17 Seat Traveller",
+        "slug": "17-seat-traveller"
+      },
+      {
+        "title": "20 Seater Mini Bus",
+        "slug": "20-seater-mini-bus"
+      },
+      {
+        "title": "Luxury Coach",
+        "slug": "luxury-coach"
+      },
+      {
+        "title": "AC & Non-AC Buses",
+        "slug": "ac-non-ac-buses"
+      }
+    ]
   },
   "AboutPage": {
     "Hero": {
@@ -1466,6 +1540,1162 @@
         "Lost Passport Guidance",
         "Document Verification"
       ]
+    }
+  },
+  "LocalTaxiBooking": {
+    "meta": {
+      "title": "Local Taxi Booking | Hourly Cab Rentals & City Sightseeing",
+      "description": "Book reliable local taxi services with Mahakumbh Tours & Travels. Choose from flexible 4-hour, 8-hour, and 12-hour cab packages for city sightseeing, business meetings, and airport transfers.",
+      "keywords": "Local Taxi Booking, Hourly Cab Rental, City Taxi Service, Local Sightseeing Cab, Airport Pickup Drop"
+    },
+    "hero": {
+      "subTitle": "City Rides",
+      "title": "Local Taxi Booking"
+    },
+    "content": {
+      "subTitle": "Intra-City Fleet",
+      "h1": "Reliable Local Taxi Services",
+      "statText": "Flexible Hourly & City Packages",
+      "descriptionBody": "Need a comfortable cab for city commuting, local temple darshan, business meetings, or shopping? Mahakumbh Tours & Travels offers punctual, clean, and affordable local taxi services driven by courteous, route-experienced chauffeurs. Choose from flexible hourly packages or point-to-point city transfers across hatchbacks, sedans, SUVs, and tempo travellers.",
+      "servicesInclude": [
+        "4 Hrs / 40 Km Package",
+        "8 Hrs / 80 Km Package",
+        "12 Hrs / 120 Km Package",
+        "Point-to-Point City Rides",
+        "Local Sightseeing Tours",
+        "Airport & Station Transfers"
+      ],
+      "packageFormats": {
+        "subTitle": "Flexible Rental Slabs",
+        "title": "Local Taxi Formats & Hourly Packages",
+        "description": "Select a local cab plan designed around your city schedule, multiple stops, and group size.",
+        "items": [
+          {
+            "formatName": "4 Hours / 40 Km Half-Day Slab",
+            "bestFor": "Quick errands, hospital appointments, railway station pickups, or a single business meeting",
+            "billingRule": "Fixed half-day base fare; extra hours or kilometers billed at standard slab rates",
+            "inclusions": "AC cab, fuel, and experienced local chauffeur included"
+          },
+          {
+            "formatName": "8 Hours / 80 Km Full-Day Slab",
+            "bestFor": "Full-day city sightseeing, local temple darshan, shopping tours, and corporate schedules",
+            "billingRule": "Most popular full-day local package; whichever limit (hours or km) is exceeded first applies",
+            "inclusions": "AC cab, fuel, and doorstep multi-stop waiting included"
+          },
+          {
+            "formatName": "12 Hours / 120 Km Extended Slab",
+            "bestFor": "Wedding guest logistics, family functions, exhibitions, and full-day city-to-suburb itineraries",
+            "billingRule": "Extended full-day coverage with transparent per-hour and per-km overflow rates",
+            "inclusions": "AC cab, fuel, and dedicated chauffeur standby throughout the day"
+          },
+          {
+            "formatName": "Point-to-Point & Terminal Transfers",
+            "bestFor": "Direct one-way drops between homes, hotels, offices, airports, and railway stations",
+            "billingRule": "Fixed distance-based or zone-based flat fare with zero surge surprises",
+            "inclusions": "Fuel, luggage assistance, and complimentary terminal waiting grace period"
+          }
+        ]
+      },
+      "operationalRules": {
+        "subTitle": "Billing & City Guidelines",
+        "title": "Key Local Taxi Rules & Transparency Guide",
+        "description": "Review how local hourly packages are calculated so you can plan your city itinerary smoothly.",
+        "items": [
+          {
+            "title": "Time & Distance Calculation Rule",
+            "details": "On hourly rental slabs, whichever limit is reached first—total hours or total kilometers—triggers standard extra hour or extra kilometer charges."
+          },
+          {
+            "title": "Municipal City Limit Boundaries",
+            "details": "Local hourly packages apply strictly within municipal city limits. Travel beyond city boundaries into highway or outstation corridors converts to outstation per-km tariffs."
+          },
+          {
+            "title": "Parking, Local Tolls & Night Allowance",
+            "details": "Mall, airport, hospital, or monument parking fees and city tolls are payable at actuals. Usage between 10:00 PM and 6:00 AM typically carries a standard night allowance (about ₹200–₹300)."
+          },
+          {
+            "title": "Pickup-to-Drop Transparency",
+            "details": "Always confirm whether your booking starts from your doorstep pickup address rather than garage-to-garage depot billing to avoid unexpected extra kilometers."
+          }
+        ]
+      }
+    }
+  },
+  "OutstationCabs": {
+    "meta": {
+      "title": "Outstation Cabs Pan India | Round-Trip & One-Way Intercity Taxi",
+      "description": "Book reliable outstation cabs across India with Mahakumbh Tours & Travels. Choose from sedans, SUVs, luxury cars, and tempo travellers for round-trip, one-way, and multi-city journeys.",
+      "keywords": "Outstation Cabs, Intercity Taxi Service, Round Trip Cab, One Way Outstation Taxi, Outstation Car Rental India"
+    },
+    "hero": {
+      "subTitle": "Intercity Travel",
+      "title": "Outstation Cabs"
+    },
+    "content": {
+      "subTitle": "Highway Ready Fleet",
+      "h1": "Outstation Cab Booking Services",
+      "statText": "Pan-India Intercity Coverage",
+      "descriptionBody": "Planning an intercity road trip, weekend getaway, corporate visit, or multi-day pilgrimage? Mahakumbh Tours & Travels provides safe, punctual, and comfortable outstation cab services across India with highway-experienced chauffeurs. Select from well-maintained sedans, SUVs, luxury vehicles, and tempo travellers with transparent per-kilometer pricing and 24/7 on-road support.",
+      "servicesInclude": [
+        "Round-Trip Outstation Cabs",
+        "One-Way Intercity Drops",
+        "Multi-City Tour Circuits",
+        "Weekend Getaway Taxis",
+        "Pilgrimage Yatra Cabs",
+        "Corporate Intercity Travel"
+      ],
+      "editorialOverview": {
+        "subTitle": "Intercity Road Travel",
+        "title": "Outstation Cab Services Across India",
+        "domesticTitle": "Round-Trip Intercity Rentals",
+        "domesticText": "Designed for multi-day family vacations, weekend hill-station getaways, and extended business circuits where the cab and chauffeur remain dedicated to your itinerary throughout the trip. Round-trip outstation bookings provide complete freedom to add local sightseeing stops along your route without worrying about return transport availability.",
+        "pilgrimageTitle": "One-Way Intercity Drops",
+        "pilgrimageText": "Ideal for point-to-point city transfers—such as Nashik to Mumbai, Mumbai to Pune, Nashik to Shirdi, or Delhi to Jaipur—where you only need a direct drop without paying for the return journey. One-way outstation cabs offer fixed, predictable fares with doorstep pickup and direct drop-off at your destination hotel, residence, or airport.",
+        "internationalTitle": "Multi-City & Pilgrimage Circuits",
+        "internationalText": "Tailored for extended spiritual yatras and regional sightseeing loops covering multiple destinations in a single trip, such as Jyotirlinga darshan routes, Ashtavinayak circuits, or Rajasthan and Himachal tours. Our route-experienced highway chauffeurs manage long-distance driving safely while keeping your schedule relaxed and comfortable."
+      },
+      "planningProcess": {
+        "subTitle": "Smooth Highway Journeys",
+        "title": "How We Organize Your Outstation Trip",
+        "stepOneTitle": "Route, Vehicle & Distance Assessment",
+        "stepOneText": "Share your pickup city, destination circuit, travel dates, and passenger count so we can recommend the right vehicle category—from fuel-efficient sedans for couples to spacious SUVs and Tempo Travellers for family groups.",
+        "stepTwoTitle": "Clear Fare Breakdown & Vehicle Allocation",
+        "stepTwoText": "Before confirming your ride, you receive a transparent fare summary outlining per-kilometer rates, daily minimum running limits, driver allowance, and estimated tolls or state border taxes so there are zero surprises on the road.",
+        "stepThreeTitle": "Chauffeur Dispatch & 24/7 Highway Support",
+        "stepThreeText": "Verified chauffeur contact details and vehicle registration numbers are shared well ahead of departure, backed by round-the-clock highway assistance for route coordination or schedule extensions."
+      },
+      "packageGuidelines": {
+        "subTitle": "Transparent Highway Billing",
+        "title": "Standard Fare Structure & Intercity Travel Guidelines",
+        "inclusionsTitle": "What Your Outstation Fare Covers",
+        "inclusionsText": "Every outstation cab booking includes a well-maintained air-conditioned commercial tourist vehicle, fuel charges for the scheduled itinerary, an experienced highway chauffeur, and valid All India Tourist Permit documentation. Luggage carriers are available on request for SUVs and group vehicles to ensure comfortable cabin seating on long drives.",
+        "guidelinesTitle": "Minimum Km Limits, Tolls & Border Taxes",
+        "guidelinesText": "Outstation round-trip tariffs typically follow a standard daily minimum running floor of 250 km to 300 km per calendar day, along with a daily driver allowance (batta) for food and overnight stay. Highway FASTag tolls, state entry taxes when crossing state borders, parking fees, and night driving charges (between 10:00 PM and 6:00 AM) are billed transparently at actuals unless booked as an all-inclusive fixed package."
+      }
+    }
+  },
+  "AirportTransfers": {
+    "meta": {
+      "title": "Airport Transfers Pan India | Punctual Airport Pickup & Drop Taxi",
+      "description": "Book reliable airport pickup and drop services across India with Mahakumbh Tours & Travels. Enjoy flight-tracked transfers, meet-and-greet support, and spacious sedans, SUVs, and tempo travellers.",
+      "keywords": "Airport Transfers India, Airport Taxi Service, Mumbai Airport to Nashik Cab, Airport Pickup Drop, Intercity Airport Cab"
+    },
+    "hero": {
+      "subTitle": "Terminal Transfers",
+      "title": "Airport Transfers"
+    },
+    "content": {
+      "subTitle": "24/7 Flight-Tracked Fleet",
+      "h1": "Reliable Airport Pickup & Drop Services",
+      "statText": "On-Time Terminal Transfers",
+      "descriptionBody": "Catching an early-morning flight or landing after a long international journey? Mahakumbh Tours & Travels provides punctual, stress-free airport pickup and drop-off services across major domestic and international terminals in India. With real-time flight monitoring, generous luggage space, and courteous chauffeurs, we ensure smooth doorstep-to-terminal connectivity.",
+      "servicesInclude": [
+        "Domestic Airport Transfers",
+        "International Terminal Pickups",
+        "Intercity Airport Drops",
+        "Meet & Greet Paging Service",
+        "Corporate Airport Cabs",
+        "Group Tempo Traveller Transfers"
+      ],
+      "slabSection": {
+        "subTitle": "Terminal Mobility",
+        "title": "Airport Pickup & Drop-Off Services",
+        "description": "Choose reliable, punctual airport transfers across domestic and international terminals in India with real-time flight tracking.",
+        "items": [
+          {
+            "formatName": "Domestic & International Airport Pickups",
+            "bestFor": "Arrivals at Mumbai (BOM), Pune (PNQ), Nashik (ISK), Delhi (DEL), Bengaluru (BLR), and major Indian airports",
+            "billingRule": "Fixed zone-based flat fare with live flight tracking and zero surge surprises",
+            "inclusions": "Meet-and-greet paging board, luggage assistance, and complimentary 45–60 minute waiting grace period"
+          },
+          {
+            "formatName": "Punctual Airport Drop-Offs",
+            "bestFor": "Early-morning departures, red-eye flights, and time-sensitive corporate check-ins",
+            "billingRule": "Transparent all-inclusive point-to-point fare confirmed prior to pickup",
+            "inclusions": "Doorstep pickup, buffer-timed route planning, and clean AC sedan, SUV, or Tempo Traveller options"
+          },
+          {
+            "formatName": "Intercity Airport-to-City Transfers",
+            "bestFor": "Direct highway transfers such as Mumbai Airport to Nashik, Mumbai Airport to Shirdi, or Pune Airport to Nashik",
+            "billingRule": "Fixed intercity drop package with pre-calculated highway tolls and driver allowance",
+            "inclusions": "Spacious boot capacity for international check-in bags, experienced highway chauffeurs, and 24/7 dispatch support"
+          },
+          {
+            "formatName": "Corporate & VIP Group Airport Transfers",
+            "bestFor": "Executive delegations, wedding guests, and conference groups arriving on multiple flights",
+            "billingRule": "Customized multi-vehicle or Tempo Traveller / luxury bus transfer packages with GST billing",
+            "inclusions": "Dedicated ground coordinator, synchronized flight-schedule tracking, and priority vehicle staging"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Seamless Terminal Coordination",
+        "title": "Flight Tracking, Waiting Policy & Terminal Guidelines",
+        "inclusionsTitle": "Flight Tracking & Complimentary Waiting Window",
+        "inclusionsText": "Every airport pickup is monitored against live airline arrival schedules so early touchdowns or flight delays never leave you stranded at the terminal. Standard bookings typically include a complimentary waiting grace period of 45 minutes for domestic arrivals and 60 minutes for international arrivals from actual flight landing time, giving you ample margin to clear immigration, customs, and baggage claim without rush.",
+        "guidelinesTitle": "Airport Parking, Toll Charges & Luggage Guidelines",
+        "guidelinesText": "Airport authority parking fees, terminal entry pick-up charges, and highway FASTag tolls are either bundled into fixed-fare packages or billed transparently at actual receipt value. When booking, sharing your exact flight number, arrival terminal, and total suitcase count helps us assign the right vehicle class—ensuring oversized international luggage fits comfortably inside the boot rather than crowding passenger seating."
+      }
+    }
+  },
+  "OneWayRoundTrip": {
+    "meta": {
+      "title": "One Way & Round Trip Cab Booking | Intercity Taxi Services India",
+      "description": "Book affordable one-way drops and round-trip cabs across India with Mahakumbh Tours & Travels. Pay only for one-side travel or enjoy dedicated multi-day chauffeur-driven rentals.",
+      "keywords": "One Way Cab Booking, Round Trip Taxi India, One Way Drop Taxi, Outstation Round Trip Cab, Intercity Cab Service"
+    },
+    "hero": {
+      "subTitle": "Flexible Journeys",
+      "title": "One Way & Round Trip"
+    },
+    "content": {
+      "subTitle": "Tailored Intercity Travel",
+      "h1": "One-Way Drops & Round-Trip Cab Services",
+      "statText": "Flexible Single & Return Plans",
+      "descriptionBody": "Whether you need a direct point-to-point drop to another city or a dedicated vehicle for a multi-day family tour, Mahakumbh Tours & Travels offers flexible one-way and round-trip cab rentals across India. Choose from clean hatchbacks, sedans, SUVs, and tempo travellers with transparent fares, verified highway chauffeurs, and 24/7 customer assistance.",
+      "servicesInclude": [
+        "One-Way City Drops",
+        "Same-Day Round Trips",
+        "Multi-Day Return Tours",
+        "Airport One-Way Transfers",
+        "Pilgrimage Round Trips",
+        "Corporate Return Cabs"
+      ],
+      "slabSection": {
+        "subTitle": "Flexible Trip Formats",
+        "title": "One-Way Drops & Round-Trip Cab Plans",
+        "description": "Choose between economical single-side city drops and dedicated multi-day round-trip rentals tailored to your travel route across India.",
+        "items": [
+          {
+            "formatName": "One-Way Intercity Cab Drops",
+            "bestFor": "Point-to-point city transfers (e.g., Nashik to Mumbai, Mumbai to Pune, Nashik to Shirdi, Delhi to Agra) without return travel",
+            "billingRule": "Single-side fixed flat fare or one-way distance billing—pay only for the distance traveled",
+            "inclusions": "Doorstep pickup, direct destination drop-off, AC vehicle, fuel, and experienced highway chauffeur"
+          },
+          {
+            "formatName": "Same-Day Round-Trip Express",
+            "bestFor": "Day-long business meetings, temple darshan visits, medical appointments, and same-day return journeys",
+            "billingRule": "Single calendar-day round-trip tariff with standard minimum running limit (typically 250–300 km)",
+            "inclusions": "Dedicated vehicle standby at your destination, fuel, and return drop back to your doorstep"
+          },
+          {
+            "formatName": "Multi-Day Round-Trip Vacations",
+            "bestFor": "Family holidays, hill-station getaways, and multi-city pilgrimage tours spanning 2 to 15+ days",
+            "billingRule": "Per-kilometer billing based on calendar-day minimum floor plus daily driver allowance",
+            "inclusions": "Complete itinerary flexibility, local sightseeing at destination cities, and 24/7 trip support"
+          },
+          {
+            "formatName": "Custom Multi-Stop Circuit Trips",
+            "bestFor": "Extended spiritual yatras (Jyotirlinga or Char Dham circuits), wedding guest logistics, and corporate roadshows",
+            "billingRule": "Tailored circuit quote covering total route kilometers, driver batta, and state permits",
+            "inclusions": "Choice of Sedans, Innova Crysta SUVs, or 12–26 seater Tempo Travellers with luggage carriers"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Smart Fare Comparison",
+        "title": "Choosing Between One-Way & Round-Trip Rentals",
+        "inclusionsTitle": "When to Choose One-Way vs. Round-Trip",
+        "inclusionsText": "A one-way cab is the most economical choice when you are relocating, catching a flight from another city, or staying at your destination for several days without needing a standby vehicle. In contrast, a round-trip rental offers greater convenience and value when you plan to return within a few days, visit multiple sightseeing spots along the way, or travel with elderly family members and heavy luggage where keeping the same car and chauffeur throughout the journey saves repeated transfers.",
+        "guidelinesTitle": "Calendar-Day Billing, Tolls & Return Rules",
+        "guidelinesText": "On round-trip bookings, running limits are calculated per calendar day (midnight to midnight, typically 250 km to 300 km/day), and unused kilometers on one day generally balance out against higher driving on another day across the total trip. Highway FASTag tolls, state border entry taxes, parking charges, and night driving allowances (usually between 10:00 PM and 6:00 AM) are either bundled into fixed one-way packages or settled transparently at actuals on round-trip itineraries."
+      }
+    }
+  },
+  "CorporateCarRental": {
+    "meta": {
+      "title": "Corporate Car Rental Pan India | Monthly Leasing & Executive Cabs",
+      "description": "Partner with Mahakumbh Tours & Travels for reliable corporate car rentals across India. Monthly executive leasing, airport transfers, MICE event logistics, and GST-compliant billing.",
+      "keywords": "Corporate Car Rental India, Monthly Corporate Cab Leasing, Executive Chauffeur Service, Business Car Hire, GST Corporate Taxi"
+    },
+    "hero": {
+      "subTitle": "Enterprise Mobility",
+      "title": "Corporate Car Rental"
+    },
+    "content": {
+      "subTitle": "Executive & Business Fleet",
+      "h1": "Corporate Car Rental & Leasing Services",
+      "statText": "GST-Compliant Business Fleet",
+      "descriptionBody": "Streamline your company's ground transportation with Mahakumbh Tours & Travels. We provide punctual, chauffeur-driven corporate car rentals across India for executive airport transfers, daily client meetings, monthly car leasing, industrial visits, and MICE events. With uniformed chauffeurs, pristine sedans, SUVs, luxury cars, and tempo travellers, we deliver dependable mobility backed by consolidated GST invoicing and 24/7 account support.",
+      "servicesInclude": [
+        "Monthly Corporate Leasing",
+        "Executive Airport Transfers",
+        "Full-Day Business Disposals",
+        "MICE & Conference Logistics",
+        "Employee Shuttle Services",
+        "GST-Compliant Billing"
+      ],
+      "slabSection": {
+        "subTitle": "Business Fleet Solutions",
+        "title": "Corporate Car Rental & Monthly Leasing Models",
+        "description": "Scalable, SLA-backed chauffeur-driven transportation tailored for corporate executives, visiting delegations, and daily business operations across India.",
+        "items": [
+          {
+            "formatName": "Monthly Dedicated Car Leasing",
+            "bestFor": "Senior executives, CXOs, regional managers, and project teams requiring an exclusive vehicle and uniformed chauffeur on a monthly retainer",
+            "billingRule": "Fixed monthly slab (typically 2,000–3,000 km / 250–300 hours per month) with transparent extra km/hour rates and zero vehicle maintenance overhead",
+            "inclusions": "Dedicated commercial vehicle, verified chauffeur, routine servicing, insurance, and immediate equivalent standby replacement"
+          },
+          {
+            "formatName": "Executive Airport Transfers & City Disposals",
+            "bestFor": "Visiting clients, board members, and business travelers needing punctual airport pickups and full-day local meeting cabs (4 Hrs/40 Km or 8 Hrs/80 Km)",
+            "billingRule": "Pre-negotiated corporate tariff slabs with live flight tracking and zero surge pricing",
+            "inclusions": "Uniformed corporate-etiquette chauffeurs, paging-board airport meet-and-greet, and sedans, Innova Crysta/Hycross, or luxury cars"
+          },
+          {
+            "formatName": "Conferences, MICE & Corporate Offsites",
+            "bestFor": "Annual general meetings, industrial visits, trade expos, and team offsites requiring synchronized multi-vehicle dispatch",
+            "billingRule": "Customized event charter packages covering sedans, VIP MPVs, 12–26 seater Tempo Travellers, and luxury coaches",
+            "inclusions": "Dedicated on-ground transport coordinator, live dispatch tracking, and priority staging at hotels and venues"
+          },
+          {
+            "formatName": "Employee Commute & Intercity Plant Visits",
+            "bestFor": "Shift-based employee shuttles, SEZ/industrial park commutes, and intercity factory or branch visits",
+            "billingRule": "Flexible per-trip, per-kilometer, or monthly wet-lease contracts tailored to shift schedules and route rosters",
+            "inclusions": "GPS-enabled commercial fleet, police-verified drivers, and 24/7 central helpdesk support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Enterprise Governance",
+        "title": "GST Invoicing, Duty Logs & Fleet Safety Standards",
+        "inclusionsTitle": "Consolidated GST Invoicing & MIS Duty Logs",
+        "inclusionsText": "Corporate accounts receive 100% GST-compliant tax invoices (SAC 9966) consolidated monthly or per trip with itemized trip logs, digital/signed duty slips, and reconciled FASTag toll receipts for effortless finance and audit approvals. Companies can configure department-wise or cost-center billing along with negotiated Pan-India corporate rates and approved credit cycles.",
+        "guidelinesTitle": "Chauffeur Vetting, Fleet Maintenance & Standby SLA",
+        "guidelinesText": "Every corporate vehicle operates with valid commercial yellow-plate registration, comprehensive passenger insurance, and scheduled preventive maintenance so your team never faces breakdown delays. Chauffeurs undergo background and police verification along with defensive driving and corporate confidentiality training, backed by a guaranteed backup vehicle replacement protocol during servicing or driver leave."
+      }
+    }
+  },
+  "PilgrimageTours": {
+    "meta": {
+      "title": "Pilgrimage Tours India | Jyotirlinga, Shirdi, Trimbakeshwar & Kumbh Yatras",
+      "description": "Book peaceful, well-organized pilgrimage tours across India with Mahakumbh Tours & Travels. Customized Jyotirlinga, Ashtavinayak, Shirdi, Kashi, Char Dham, and Nashik Kumbh yatra packages.",
+      "keywords": "Pilgrimage Tours India, Jyotirlinga Tour Package, Trimbakeshwar Shirdi Taxi, Ashtavinayak Yatra, Nashik Kumbh Mela Tour, Char Dham Yatra Package"
+    },
+    "hero": {
+      "subTitle": "Spiritual Journeys",
+      "title": "Pilgrimage Tours"
+    },
+    "content": {
+      "subTitle": "Sacred Yatra Specialists",
+      "h1": "Guided Pilgrimage & Temple Darshan Tours",
+      "statText": "Devotee-Focused Yatra Packages",
+      "descriptionBody": "Embark on a serene, stress-free spiritual journey with Mahakumbh Tours & Travels. Headquartered in the holy city of Nashik, we organize customized pilgrimage tours across Maharashtra and India—covering Jyotirlinga circuits, Trimbakeshwar–Shirdi darshan, Ashtavinayak yatras, Kashi–Ayodhya, Char Dham, and Nashik Kumbh Mela. With patient, route-experienced chauffeurs, clean family vehicles, and verified pure-vegetarian accommodations, we take care of every travel detail so you can focus purely on devotion.",
+      "servicesInclude": [
+        "Trimbakeshwar & Shirdi Darshan",
+        "12 Jyotirlinga Yatra Circuits",
+        "Ashtavinayak Temple Tours",
+        "Kashi, Prayagraj & Ayodhya",
+        "Char Dham & Ujjain Yatras",
+        "Nashik Kumbh Mela Packages"
+      ],
+      "slabSection": {
+        "subTitle": "Spiritual Circuits Across India",
+        "title": "Pilgrimage Tour Packages & Temple Darshan Circuits",
+        "description": "Thoughtfully paced, family-friendly pilgrimage tours across Maharashtra and Pan-India sacred destinations with dedicated chauffeurs and pre-arranged temple stays.",
+        "items": [
+          {
+            "formatName": "Nashik, Trimbakeshwar & Shirdi Darshan Circuit",
+            "bestFor": "Devotees seeking blessings at Trimbakeshwar Jyotirlinga, Panchavati temples, Muktidham, Saptashrungi Vani, and Sai Baba Temple in Shirdi",
+            "billingRule": "Flexible 1-day to 3-day regional yatra packages with transparent per-km or fixed circuit pricing",
+            "inclusions": "Doorstep pickup in Nashik/Mumbai/Pune, AC sedan/SUV/Tempo Traveller, temple parking coordination, and verified vegetarian-friendly hotels"
+          },
+          {
+            "formatName": "Maharashtra Jyotirlinga & Ashtavinayak Yatras",
+            "bestFor": "Spiritual groups and families covering Maharashtra's five Jyotirlingas (Trimbakeshwar, Bhimashankar, Grishneshwar, Aundha Nagnath, Parli Vaijnath) or all eight Ashtavinayak Ganpati temples",
+            "billingRule": "All-inclusive multi-day circuit quote covering total route kilometers, driver allowance, highway tolls, and accommodation",
+            "inclusions": "Route-experienced chauffeurs familiar with early-morning abhishek timings, clean family rooms, and group Tempo Traveller options"
+          },
+          {
+            "formatName": "Pan-India Char Dham, Kashi & Ujjain Yatras",
+            "bestFor": "Extended pilgrimages to Varanasi–Prayagraj–Ayodhya, Ujjain Mahakaleshwar–Omkareshwar, Rameswaram–Tirupati, and Uttarakhand Char Dham",
+            "billingRule": "Customized flight/train + private cab + hotel itinerary tailored to group size and seasonal yatra windows",
+            "inclusions": "End-to-end itinerary planning, pre-booked dharamshala or deluxe hotels, senior-citizen pace adjustments, and 24/7 trip support"
+          },
+          {
+            "formatName": "Nashik Mahakumbh & Royal Shahi Snan Packages",
+            "bestFor": "Pilgrims, akhara visitors, and spiritual groups planning their holy dip and temple darshan during Nashik–Trimbakeshwar Kumbh Mela",
+            "billingRule": "Advance-booked accommodation, shuttle cab, and guided darshan packages with transparent seasonal tariffs",
+            "inclusions": "Verified lodging near ghat zones, dedicated local transport, crowd-timing guidance, and round-the-clock ground assistance"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Care & Preparation",
+        "title": "Senior-Citizen Support & Pilgrimage Travel Guidelines",
+        "inclusionsTitle": "Senior-Citizen Comfort & Pure-Vegetarian Meal Care",
+        "inclusionsText": "Because pilgrimage journeys frequently include elderly parents and multi-generational families, our itineraries prioritize gentle driving schedules, minimal walking transfers near temple gates, and ground-floor or elevator-equipped hotel accommodations. Upon request, we coordinate pure-vegetarian and satvik meal plans at trusted dining halls and hotels along your yatra route.",
+        "guidelinesTitle": "VIP Darshan Passes, Temple Dress Codes & Registration",
+        "guidelinesText": "Many major shrines—including Trimbakeshwar, Shirdi, Tirupati, Kashi Vishwanath, and Char Dham—require online darshan time-slot registration or biometric yatra passes during peak festival days. Carrying original government photo IDs for every pilgrim, adhering to traditional temple dress codes for garbhagriha or abhishek rituals, and booking well ahead of Shravan, Mahashivratri, or Kumbh dates ensures a peaceful, unhurried darshan experience."
+      }
+    }
+  },
+  "GroupTransportation": {
+    "meta": {
+      "title": "Group Transportation India | Tempo Traveller, Mini-Bus & Luxury Coach Hire",
+      "description": "Book reliable group transportation across India with Mahakumbh Tours & Travels. Hire 9 to 26 seater Tempo Travellers, AC mini-buses, and luxury coaches for weddings, corporate events, and pilgrimages.",
+      "keywords": "Group Transportation India, Tempo Traveller Rental, Luxury Bus Hire, Mini Bus Booking, Wedding Guest Transport, Group Tour Coach"
+    },
+    "hero": {
+      "subTitle": "Group Mobility",
+      "title": "Group Transportation"
+    },
+    "content": {
+      "subTitle": "Tempo Travellers & Coaches",
+      "h1": "Group Transportation & Charter Bus Services",
+      "statText": "9 to 50+ Seater Fleet",
+      "descriptionBody": "Traveling together makes every journey more memorable and convenient. Mahakumbh Tours & Travels offers spacious, air-conditioned group transportation across India—including 9 to 26 seater Tempo Travellers, AC mini-buses, and luxury coaches. Ideal for family reunions, wedding guest shuttles, pilgrimage yatras, school trips, and corporate delegations, our group fleet delivers comfort, safety, and coordinated logistics.",
+      "servicesInclude": [
+        "9–12 Seater Tempo Travellers",
+        "17–26 Seater Tempo Travellers",
+        "27–35 Seater AC Mini-Buses",
+        "40–50+ Seater Luxury Coaches",
+        "Wedding Guest Shuttle Fleets",
+        "Corporate & School Charters"
+      ],
+      "slabSection": {
+        "subTitle": "Large-Group Mobility",
+        "title": "Tempo Travellers, Mini-Buses & Luxury Coach Rentals",
+        "description": "Keep your entire family, wedding party, pilgrimage group, or corporate delegation traveling together in comfort across India.",
+        "items": [
+          {
+            "formatName": "9 to 12 Seater Luxury Tempo Travellers",
+            "bestFor": "Joint families, small friend circles, and executive teams needing pushback captain seats and generous cabin legroom",
+            "billingRule": "Transparent per-kilometer outstation tariff (with standard daily minimum limit) or 8-hour/12-hour local city charter slabs",
+            "inclusions": "Dual AC vents, pushback reclining seats, roof luggage carrier, LED entertainment screen, and experienced commercial chauffeur"
+          },
+          {
+            "formatName": "17 to 26 Seater Force Tempo Travellers",
+            "bestFor": "Extended family reunions, community pilgrimage yatras, school/college excursions, and wedding guest transfers",
+            "billingRule": "Customized multi-day circuit quote or fixed local event package based on total route distance and group headcount",
+            "inclusions": "High-roof walk-through aisle, overhead parcel racks, rear luggage compartment, and All India Tourist Permit compliance"
+          },
+          {
+            "formatName": "27 to 35 Seater AC Mini-Buses",
+            "bestFor": "Corporate offsites, industrial plant tours, destination wedding logistics, and medium-sized group tours",
+            "billingRule": "Daily charter retainer plus per-kilometer running charges and state border tax billing at actuals",
+            "inclusions": "Air-suspension ride comfort, panoramic tinted windows, PA microphone system, and dedicated luggage bay"
+          },
+          {
+            "formatName": "40 to 50+ Seater Volvo & Luxury Coaches",
+            "bestFor": "Large conferences, MICE conventions, university delegations, and mega pilgrimage convoys across India",
+            "billingRule": "All-inclusive multi-day charter contracts with GST invoicing and optional multi-bus fleet coordination",
+            "inclusions": "Plush reclining seats, undercarriage luggage holds, experienced heavy-vehicle highway drivers, and 24/7 dispatch support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Coordinated Fleet Management",
+        "title": "Luggage Capacity, Permit Rules & Group Charter Guidelines",
+        "inclusionsTitle": "Luggage Storage, Seating Configuration & Route Access",
+        "inclusionsText": "Selecting the right group vehicle depends on both passenger headcount and total suitcase volume—for example, a 17-seater Tempo Traveller with 17 passengers and large check-in bags requires an external roof carrier or dedicated luggage van. Additionally, certain hill-station roads, narrow temple lanes, and historic city centers restrict large 45-seater buses, where pairing two 17-seater Tempo Travellers ensures closer drop-offs right near hotel and shrine gates.",
+        "guidelinesTitle": "Interstate Taxes, Driver Batta & Advance Charter Booking",
+        "guidelinesText": "Commercial Tempo Travellers and luxury coaches carry higher state entry taxes, highway toll slabs, and daily driver/cleaner allowances than standard sedans, all of which are itemized clearly in your charter quotation. Because large coaches and 17–26 seater Tempo Travellers are in high demand during wedding seasons, school vacations, and Kumbh Mela dates, booking at least 2 to 4 weeks in advance secures your preferred seating layout and vehicle model."
+      }
+    }
+  },
+  "WeddingCars": {
+    "meta": {
+      "title": "Wedding Car Rental India | Luxury Bridal Cars, Baraat SUVs & Guest Shuttles",
+      "description": "Book luxury wedding cars and guest transportation with Mahakumbh Tours & Travels. Hire Mercedes, BMW, Audi, Fortuner, vintage cars, and Tempo Travellers for weddings across India.",
+      "keywords": "Wedding Car Rental India, Luxury Bridal Car Hire, Baraat Car Booking, Vintage Wedding Car, Wedding Guest Transport, Luxury Car Marriage"
+    },
+    "hero": {
+      "subTitle": "Celebration Mobility",
+      "title": "Wedding Cars"
+    },
+    "content": {
+      "subTitle": "Royal Bridal & Baraat Fleet",
+      "h1": "Luxury Wedding Car Rental Services",
+      "statText": "Signature Wedding Fleet",
+      "descriptionBody": "Make your wedding entrance unforgettable with Mahakumbh Tours & Travels. We offer a curated fleet of luxury bridal sedans, commanding SUVs, vintage classics, and coordinated guest shuttles for weddings, engagements, and destination celebrations across India. With uniformed chauffeurs, paint-safe floral decoration support, and punctual venue coordination, we ensure seamless elegance for the bride, groom, and every wedding guest.",
+      "servicesInclude": [
+        "Luxury Bridal Sedans (BMW/Audi/Mercedes)",
+        "Fortuner & Premium Baraat SUVs",
+        "Vintage & Heritage Wedding Cars",
+        "Floral Car Decoration Support",
+        "Guest Airport & Hotel Shuttles",
+        "Multi-Day Wedding Fleet Management"
+      ],
+      "slabSection": {
+        "subTitle": "Luxury Bridal & Wedding Fleet",
+        "title": "Wedding Cars, Vintage Classics & Guest Logistics",
+        "description": "Arrive in timeless elegance on your special day with chauffeur-driven luxury sedans, premium SUVs, vintage classics, and coordinated guest shuttles across India.",
+        "items": [
+          {
+            "formatName": "Luxury Bridal Sedans (Mercedes, BMW & Audi)",
+            "bestFor": "Groom's baraat entry, bridal arrival at the mandap, and post-ceremony vidaai transfers in Mercedes E-Class/S-Class, BMW 5 Series, or Audi A6",
+            "billingRule": "Fixed wedding event slabs (typically 4 Hrs / 40 Km or 8 Hrs / 80 Km) with transparent extra-hour rates",
+            "inclusions": "Well-groomed uniformed chauffeur, pristine polished exterior, fresh floral ribbon decoration option, and priority venue staging"
+          },
+          {
+            "formatName": "Royal SUVs & Open-Top Baraat Vehicles",
+            "bestFor": "Grand baraat processions, destination palace weddings, and VIP family movement in Toyota Fortuner, Innova Hycross, or open-top Jeep/Thar setups",
+            "billingRule": "Half-day or full-day wedding charter packages tailored to ceremony schedules and venue distance",
+            "inclusions": "Spacious cabin for heavy bridal attire, experienced event chauffeur, dual-zone climate control, and coordinated convoy timing"
+          },
+          {
+            "formatName": "Vintage & Heritage Wedding Cars",
+            "bestFor": "Classic royal wedding entries, pre-wedding photoshoots, and heritage resort ceremonies",
+            "billingRule": "Special event-slot charter packages with advance reservation and dedicated handling",
+            "inclusions": "Restored classic automobile, uniformed chauffeur, photo-ready presentation, and floral garland compatibility"
+          },
+          {
+            "formatName": "Wedding Guest Shuttles & Family Coaches",
+            "bestFor": "Synchronized airport/railway pickups and hotel-to-venue transfers for outstation wedding guests using Dzire/Ertiga fleets, 12–26 seater Tempo Travellers, and luxury buses",
+            "billingRule": "Multi-day wedding fleet packages with consolidated billing and dedicated ground transport desk",
+            "inclusions": "On-site fleet coordinator, guest-list pickup tracking, and 24/7 dispatch support throughout multi-day festivities"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Flawless Event Execution",
+        "title": "Floral Decoration Rules, Timing & Wedding Booking Guidelines",
+        "inclusionsTitle": "Floral Decoration & Paint-Safe Styling Guidelines",
+        "inclusionsText": "Fresh floral arrangements, satin ribbons, and custom nameplates can be arranged either through our wedding partners or by your event florist prior to venue dispatch. To protect luxury vehicle paintwork and sensors, only non-abrasive suction cups, soft satin ribbons, and paint-safe floral foam are permitted—strictly avoiding harsh adhesives, tapes, or heavy metal frames on the bonnet and roof.",
+        "guidelinesTitle": "Peak Muhurat Booking & Overtime Flexibility",
+        "guidelinesText": "Because Indian wedding ceremonies often extend past scheduled auspicious (muhurat) timings due to rituals, photography, and baraat processions, our wedding packages offer flexible overtime extensions billed at pre-agreed hourly slabs. During peak wedding seasons (November–February and April–June), booking luxury sedans and Tempo Traveller guest fleets at least 3 to 6 weeks in advance ensures guaranteed model availability and smooth venue coordination."
+      }
+    }
+  },
+  "CorporateEvents": {
+    "meta": {
+      "title": "Corporate Events & MICE Transportation India | Conference & Offsite Fleet",
+      "description": "Manage seamless corporate event transportation across India with Mahakumbh Tours & Travels. Hire executive sedans, SUVs, Tempo Travellers, and luxury coaches for conferences, offsites, and expos.",
+      "keywords": "Corporate Events Transportation India, MICE Logistics, Conference Cab Service, Corporate Offsite Bus Hire, Delegate Airport Transfers, Event Fleet Management"
+    },
+    "hero": {
+      "subTitle": "MICE & Event Mobility",
+      "title": "Corporate Events"
+    },
+    "content": {
+      "subTitle": "Conference & Offsite Specialists",
+      "h1": "Corporate Events & MICE Fleet Services",
+      "statText": "Synchronized Event Logistics",
+      "descriptionBody": "Executing a successful corporate conference, annual offsite, trade expo, or dealer convention requires clockwork ground transportation. Mahakumbh Tours & Travels provides end-to-end corporate event mobility across India—combining executive sedans, VIP SUVs, Tempo Travellers, and luxury coaches with on-site transport coordinators, live flight tracking, and consolidated GST invoicing.",
+      "servicesInclude": [
+        "Conferences & AGM Shuttles",
+        "Corporate Offsites & Retreats",
+        "Trade Expos & Roadshows",
+        "VIP Speaker & Delegate Cabs",
+        "On-Site Transport Helpdesk",
+        "Consolidated GST Billing"
+      ],
+      "slabSection": {
+        "subTitle": "Synchronized Event Mobility",
+        "title": "Conferences, Offsites, Exhibitions & VIP Event Fleet",
+        "description": "End-to-end ground transportation management for corporate summits, dealer meets, trade expos, and team retreats across India.",
+        "items": [
+          {
+            "formatName": "Conferences, Summits & Annual General Meetings",
+            "bestFor": "Corporate conferences, board summits, leadership town halls, and multi-day seminars needing timed hotel-to-venue shuttles",
+            "billingRule": "Custom event charter packages billed per vehicle/day or per transfer slab with consolidated GST invoicing",
+            "inclusions": "Uniformed corporate chauffeurs, scheduled shuttle loops, sedans, Innova Crysta/Hycross MPVs, and 24/7 dispatch desk"
+          },
+          {
+            "formatName": "Team Offsites, Retreats & Dealer Meets",
+            "bestFor": "Outstation corporate offsites (Lonavala, Mahabaleshwar, Igatpuri, Goa, Udaipur), distributor conventions, and annual reward trips",
+            "billingRule": "All-inclusive multi-day group charter packages covering fleet, highway tolls, state taxes, and optional hotel blocks",
+            "inclusions": "12–26 seater Tempo Travellers, AC mini-buses, 45+ seater luxury coaches, and coordinated highway convoy management"
+          },
+          {
+            "formatName": "Trade Expos, Product Launches & Roadshows",
+            "bestFor": "Industry exhibitions, B2B trade fairs, multi-city brand roadshows, and media/press delegation logistics",
+            "billingRule": "Flexible daily disposal slabs (8 Hrs / 80 Km or 12 Hrs / 120 Km) with easy schedule extensions",
+            "inclusions": "Dedicated transport desk at the venue, branding/placard coordination, and standby backup vehicles"
+          },
+          {
+            "formatName": "VIP Speaker & International Delegate Transfers",
+            "bestFor": "Keynote speakers, foreign investors, CXOs, and diplomatic guests arriving on staggered flights",
+            "billingRule": "Priority executive airport pickup and full-day disposal packages in Mercedes, BMW, Audi, or Toyota Camry/Fortuner",
+            "inclusions": "Live flight-tracked paging-board meet-and-greet, protocol-trained chauffeurs, and priority venue gate drop-offs"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "On-Ground Precision",
+        "title": "Event Control Desk, Manifest Tracking & GST Billing Standards",
+        "inclusionsTitle": "Dedicated Transport Desk & Guest Manifest Coordination",
+        "inclusionsText": "For large corporate gatherings involving 10 to 100+ vehicles, we assign an on-site transport supervisor who manages arrival manifests, flight-delay adjustments, and hotel-to-convention-center dispatch schedules in real time. Clear vehicle numbering, digital driver allocation sheets, and WhatsApp/SMS chauffeur alerts ensure delegates board the right vehicle immediately without lobby congestion.",
+        "guidelinesTitle": "Consolidated GST Invoicing & Flexible Event Extensions",
+        "guidelinesText": "Corporate event organizers receive a single consolidated 100% GST-compliant tax invoice (SAC 9966) supported by vehicle-wise duty logs, signed trip sheets, and toll receipts for smooth corporate accounting. Because keynote sessions, gala dinners, and networking events frequently run behind schedule, our event packages include flexible overtime slabs and pre-staged standby vehicles so late-evening guest drops run without interruption."
+      }
+    }
+  },
+  "VipTransfers": {
+    "meta": {
+      "title": "VIP Transfers India | Luxury Chauffeur Service & Executive Car Hire",
+      "description": "Book discreet, protocol-driven VIP transfers across India with Mahakumbh Tours & Travels. Hire Mercedes S-Class, BMW, Audi, Toyota Vellfire, and luxury SUVs with uniformed chauffeurs.",
+      "keywords": "VIP Transfers India, Luxury Chauffeur Service, Executive Airport Pickup, Toyota Vellfire Rental, VIP Delegation Transport, Celebrity Car Hire India"
+    },
+    "hero": {
+      "subTitle": "Executive Protocol",
+      "title": "VIP Transfers"
+    },
+    "content": {
+      "subTitle": "White-Glove Chauffeur Fleet",
+      "h1": "VIP & Executive Chauffeur Transfer Services",
+      "statText": "Discreet Protocol-Driven Fleet",
+      "descriptionBody": "When first impressions, privacy, and punctuality matter most, Mahakumbh Tours & Travels delivers white-glove VIP transfer services across India. Tailored for CXOs, visiting dignitaries, celebrities, HNI families, and international delegates, our fleet pairs flagship luxury sedans and lounge MPVs with protocol-trained uniformed chauffeurs, live flight monitoring, and 24/7 concierge dispatch.",
+      "servicesInclude": [
+        "Flagship Luxury Sedans",
+        "Toyota Vellfire & Lounge MPVs",
+        "Private Terminal Meet & Greet",
+        "Discreet NDA Chauffeurs",
+        "Assistant-Led Booking Desk",
+        "VIP Convoy Coordination"
+      ],
+      "slabSection": {
+        "subTitle": "Discreet Luxury Mobility",
+        "title": "VIP Chauffeur Transfers, Luxury Sedans & Delegation Convoys",
+        "description": "White-glove, protocol-driven ground transportation across India for CXOs, visiting dignitaries, celebrities, HNI families, and international delegates.",
+        "items": [
+          {
+            "formatName": "Flagship Luxury Sedans (Mercedes S-Class, BMW 7 Series & Audi A8)",
+            "bestFor": "Visiting global executives, keynote speakers, diplomats, and high-net-worth travelers seeking quiet acoustic comfort and executive rear-seat luxury",
+            "billingRule": "Fixed airport transfer slabs or pre-booked 4-hour / 8-hour city disposal packages with consolidated corporate or personal billing",
+            "inclusions": "Immaculate odor-free cabin, pre-cooled interior, bottled water, mobile charging cables, and protocol-trained uniformed chauffeur"
+          },
+          {
+            "formatName": "Executive Luxury MPVs & SUVs (Toyota Vellfire, Kia Carnival & Fortuner)",
+            "bestFor": "High-profile families, artist/celebrity entourages, and senior board delegations traveling with security personnel or extra check-in luggage",
+            "billingRule": "Tailored half-day, full-day, or intercity VIP charter tariffs with transparent toll and parking reconciliation",
+            "inclusions": "Reclining lounge captain seats, privacy sunshades, generous luggage space, and experienced highway/city chauffeurs"
+          },
+          {
+            "formatName": "Private Aviation, FBO & Terminal Meet-and-Greet Transfers",
+            "bestFor": "Commercial first/business-class arrivals and private jet terminal pickups requiring seamless airside-to-porch coordination",
+            "billingRule": "Live flight-tracked fixed transfer packages with complimentary 60-minute terminal waiting window",
+            "inclusions": "Personalized paging-board greeting (or discreet no-signage handoff upon request), baggage handling, and priority porch staging"
+          },
+          {
+            "formatName": "High-Profile Delegation & Convoy Coordination",
+            "bestFor": "Government dignitaries, foreign investors, spiritual leaders, and VIP wedding or summit guests requiring multi-vehicle synchronized movement",
+            "billingRule": "Custom multi-vehicle charter retainers with dedicated ground transport supervisor and 24/7 command desk",
+            "inclusions": "Sequential vehicle numbering, pre-verified route reconnaissance, assistant/security-team update channels, and immediate standby backup"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "White-Glove Etiquette",
+        "title": "Discretion, Cabin Preparation & Assistant-Led Booking Protocol",
+        "inclusionsTitle": "Chauffeur Discretion, NDA Privacy & Cabin Readiness",
+        "inclusionsText": "Every VIP transfer is handled by senior, background-verified chauffeurs trained in executive etiquette, non-intrusive conduct, and strict passenger confidentiality. Vehicles arrive at least 20 to 30 minutes ahead of scheduled pickup with an immaculate exterior, sanitized leather upholstery, pre-set cabin climate, and zero cash or payment discussions at the vehicle door.",
+        "guidelinesTitle": "Assistant-Led Coordination & Pre-Trip Security Briefing",
+        "guidelinesText": "Designed for executive assistants, family offices, and event protocol teams, bookings capture exact reporting times, terminal gates, hotel porch access rules, and preferred signage or low-profile handoff notes upfront. Confirmed chauffeur credentials, photograph, and vehicle registration details are shared in advance, while live journey updates go directly to the coordinator so the VIP guest travels undisturbed."
+      }
+    }
+  },
+  "AirportPickup": {
+    "meta": {
+      "title": "Airport Pickup Service India | Meet & Greet Arrival Cab Booking",
+      "description": "Book reliable airport pickup cabs across India with Mahakumbh Tours & Travels. Enjoy live flight tracking, paging-board meet-and-greet, complimentary waiting time, and spacious sedans or SUVs.",
+      "keywords": "Airport Pickup Service India, Airport Arrival Taxi, Mumbai Airport Pickup Cab, Meet and Greet Airport Taxi, Intercity Airport Pickup"
+    },
+    "hero": {
+      "subTitle": "Arrival Mobility",
+      "title": "Airport Pickup"
+    },
+    "content": {
+      "subTitle": "Flight-Tracked Arrival Fleet",
+      "h1": "Punctual Airport Pickup & Meet-and-Greet Services",
+      "statText": "Zero-Wait Arrival Pickups",
+      "descriptionBody": "Walk straight out of the airport arrival terminal into a clean, pre-cooled cab with Mahakumbh Tours & Travels. We provide punctual airport pickup services across major domestic and international airports in India—featuring real-time flight tracking, paging-board meet-and-greet at the exit gate, luggage assistance, and generous boot space for family or corporate travelers.",
+      "servicesInclude": [
+        "Domestic Terminal Pickups",
+        "International Arrival Cabs",
+        "Paging-Board Meet & Greet",
+        "Mumbai Airport to Nashik/Shirdi",
+        "Live Flight Delay Tracking",
+        "Group & Family Arrival SUVs"
+      ],
+      "slabSection": {
+        "subTitle": "Arrival Concierge Fleet",
+        "title": "Airport Pickup Packages & Meet-and-Greet Services",
+        "description": "Step out of the arrival gate to a waiting, pre-cooled vehicle and uniformed chauffeur across major Indian domestic and international airports.",
+        "items": [
+          {
+            "formatName": "Domestic Terminal Arrival Pickups",
+            "bestFor": "Arrivals at Mumbai (BOM T1/T2), Pune (PNQ), Nashik (ISK), Delhi (DEL), Bengaluru (BLR), and major domestic terminals",
+            "billingRule": "Fixed zone-based flat pickup fare locked at booking—no surge pricing or meter anxiety",
+            "inclusions": "Live flight arrival tracking, paging-board greeting at exit gate, luggage trolley assistance, and complimentary 45-minute waiting window"
+          },
+          {
+            "formatName": "International Arrival & Long-Haul Pickups",
+            "bestFor": "Overseas travelers, NRI families, and international business flyers clearing immigration, customs, and multi-baggage claim",
+            "billingRule": "All-inclusive fixed terminal pickup rate with extended waiting grace period",
+            "inclusions": "Complimentary 60-minute waiting period from actual touchdown, high-boot sedans/Innova Crysta SUVs for oversized suitcases, and 24/7 arrival desk support"
+          },
+          {
+            "formatName": "Intercity Airport-to-Outstation Pickups",
+            "bestFor": "Direct highway pickups from Mumbai Airport to Nashik, Mumbai Airport to Shirdi, or Pune Airport to Nashik right after landing",
+            "billingRule": "Fixed intercity pickup package covering highway distance, driver allowance, and pre-calculated FASTag tolls",
+            "inclusions": "Highway-experienced chauffeurs, comfortable reclining seats for post-flight rest, and direct doorstep drop at your hotel or residence"
+          },
+          {
+            "formatName": "Group, Family & Delegation Arrival Pickups",
+            "bestFor": "Wedding guests, corporate teams, and large families arriving together or across staggered flights with heavy luggage",
+            "billingRule": "Customized Innova Hycross, 12–26 seater Tempo Traveller, or multi-cab arrival packages with consolidated billing",
+            "inclusions": "Dedicated arrival coordinator, roof/rear luggage storage, and synchronized multi-flight pickup staging"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Stress-Free Arrival Protocol",
+        "title": "Live Flight Tracking, Waiting Grace Period & Baggage Guidelines",
+        "inclusionsTitle": "Real-Time Flight Tracking & Complimentary Waiting Grace Period",
+        "inclusionsText": "Every airport pickup is linked to your live flight number so early arrivals or airline delays automatically adjust your chauffeur's reporting time at the terminal. Bookings include a complimentary waiting window of 45 minutes for domestic flights and 60 minutes for international flights counted from actual landing time, giving you ample buffer for baggage belts and customs clearance before nominal extra-waiting slabs apply.",
+        "guidelinesTitle": "Paging-Board Pickup Points, Parking Fees & Luggage Sizing",
+        "guidelinesText": "Chauffeur contact details and vehicle numbers are sent via SMS and WhatsApp prior to takeoff, and your driver meets you at the designated arrival exit gate holding a clear name placard. Airport authority parking charges and terminal pick-up fees are either included in fixed-fare quotes or billed transparently at actual receipt value; sharing your exact suitcase count during booking ensures we assign a sedan, SUV, or Tempo Traveller with sufficient boot space."
+      }
+    }
+  },
+  "BusinessMeetings": {
+    "meta": {
+      "title": "Business Meeting Car Rental India | Hourly Executive Cab Disposals",
+      "description": "Book punctual chauffeur-driven cars for business meetings across India with Mahakumbh Tours & Travels. Flexible 4-hour, 8-hour, and 12-hour executive cab packages with GST billing.",
+      "keywords": "Business Meeting Car Rental, Hourly Executive Cab, Corporate Meeting Taxi, Chauffeur Driven Business Car, Full Day Meeting Cab India"
+    },
+    "hero": {
+      "subTitle": "Corporate Schedules",
+      "title": "Business Meetings"
+    },
+    "content": {
+      "subTitle": "Executive Point-to-Point & Hourly Fleet",
+      "h1": "Chauffeur-Driven Cars for Business Meetings",
+      "statText": "Punctual Executive Disposals",
+      "descriptionBody": "Stay focused on your agenda while Mahakumbh Tours & Travels handles your city transit between boardrooms, client offices, industrial parks, and airports. We provide punctual, chauffeur-driven sedans, premium SUVs, and luxury cars across India for half-day and full-day business meeting schedules—backed by uniformed chauffeurs, flexible standby waiting, and 100% GST-compliant corporate billing.",
+      "servicesInclude": [
+        "4 Hrs / 40 Km Half-Day Cabs",
+        "8 Hrs / 80 Km Full-Day Disposals",
+        "12 Hrs / 120 Km Extended Charters",
+        "Airport-to-Boardroom Transfers",
+        "Client Hospitality Luxury Cars",
+        "GST-Compliant Expense Billing"
+      ],
+      "slabSection": {
+        "subTitle": "Executive City Mobility",
+        "title": "Business Meeting Cabs, Hourly Disposals & Client Transfers",
+        "description": "Punctual, chauffeur-driven executive cars tailored for multi-stop corporate schedules, investor roadshows, and client visits across Indian business hubs.",
+        "items": [
+          {
+            "formatName": "Half-Day Business Disposal (4 Hrs / 40 Km)",
+            "bestFor": "Single boardroom meetings, bank or legal appointments, embassy visits, and short client consultations within city limits",
+            "billingRule": "Fixed half-day corporate slab; additional hours or kilometers billed transparently at pre-agreed contract rates",
+            "inclusions": "Well-groomed uniformed chauffeur, clean AC sedan or SUV, fuel, and doorstep office/hotel standby waiting"
+          },
+          {
+            "formatName": "Full-Day Multi-Meeting Charter (8 Hrs / 80 Km & 12 Hrs / 120 Km)",
+            "bestFor": "Back-to-back client meetings across industrial zones (MIDC, IT parks, BKC, Cyber City), investor pitches, and full-day executive itineraries",
+            "billingRule": "All-inclusive hourly/distance package where whichever limit is reached first triggers standard overflow slabs",
+            "inclusions": "Dedicated chauffeur standby throughout the day, zero rebooking delays between meetings, and choice of Dzire/Ciaz, Innova Crysta/Hycross, or luxury sedans"
+          },
+          {
+            "formatName": "Airport-to-Boardroom Express Transfers",
+            "bestFor": "Same-day fly-in, fly-out executives arriving for morning meetings and catching evening return flights",
+            "billingRule": "Combined airport pickup + city meeting disposal + return airport drop package with live flight monitoring",
+            "inclusions": "Paging-board terminal arrival pickup, luggage safekeeping in the vehicle during meetings, and buffer-timed return airport drop-off"
+          },
+          {
+            "formatName": "Client Hospitality & Executive Roadshow Fleet",
+            "bestFor": "Hosting visiting international clients, auditors, and senior leadership teams in Mercedes, BMW, Audi, or Toyota Camry/Vellfire",
+            "billingRule": "Priority executive tariff slabs with consolidated GST invoicing and dedicated account manager support",
+            "inclusions": "Protocol-trained chauffeurs, spotless cabin presentation, bottled water, charging ports, and last-minute schedule flexibility"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Executive Reliability",
+        "title": "Chauffeur Standby Protocol, Privacy & Corporate GST Billing",
+        "inclusionsTitle": "Standby Readiness, Route Punctuality & Cabin Discretion",
+        "inclusionsText": "Business meetings rarely follow a rigid minute-by-minute script, so your chauffeur remains stationed in designated parking zones near your office tower or hotel lobby ready for immediate dispatch between stops. Drivers are trained in corporate etiquette, silent cabin conduct, and route optimization around peak traffic corridors so executives can take confidential calls or prepare presentations uninterrupted during transit.",
+        "guidelinesTitle": "Consolidated GST Invoicing, Digital Duty Slips & Credit Accounts",
+        "guidelinesText": "Every business meeting booking generates a 100% GST-compliant tax invoice (SAC 9966) backed by time-stamped digital duty slips, odometer logs, and actual parking/toll receipts for seamless expense reimbursement. Registered corporate clients can also set up monthly consolidated billing, department-wise cost-center tagging, and instant admin booking access."
+      }
+    }
+  },
+  "HotelTransfers": {
+    "meta": {
+      "title": "Hotel Transfers India | Airport-to-Hotel & Resort Cab Booking",
+      "description": "Book punctual hotel transfers across India with Mahakumbh Tours & Travels. Direct airport and station-to-hotel pickups, luxury resort drops, and multi-hotel guest shuttles.",
+      "keywords": "Hotel Transfers India, Airport to Hotel Cab, Resort Transfer Service, Hotel Pickup Drop Taxi, Luxury Hotel Chauffeur Service"
+    },
+    "hero": {
+      "subTitle": "Hospitality Mobility",
+      "title": "Hotel Transfers"
+    },
+    "content": {
+      "subTitle": "Door-to-Lobby Chauffeur Fleet",
+      "h1": "Reliable Hotel & Resort Transfer Services",
+      "statText": "Seamless Lobby-to-Terminal Rides",
+      "descriptionBody": "Start and end your hotel stay without transport stress. Mahakumbh Tours & Travels offers punctual, chauffeur-driven hotel transfers across India—connecting airports, railway stations, city business hotels, and outstation resorts. With luggage-friendly sedans, spacious SUVs, luxury cars, and group Tempo Travellers, we coordinate smoothly with hotel concierge and bell-desk teams for effortless porch pickups and drop-offs.",
+      "servicesInclude": [
+        "Airport-to-Hotel Pickups",
+        "Railway Station Hotel Drops",
+        "Outstation Resort Transfers",
+        "Luxury Concierge Disposals",
+        "Multi-Hotel Event Shuttles",
+        "Luggage-Friendly SUVs & Vans"
+      ],
+      "slabSection": {
+        "subTitle": "Door-to-Lobby Hospitality Mobility",
+        "title": "Hotel Transfers, Resort Shuttles & Inter-Property Cabs",
+        "description": "Punctual, luggage-friendly chauffeur transfers connecting airports, railway stations, business hotels, and heritage resorts across India.",
+        "items": [
+          {
+            "formatName": "Airport & Railway Station to Hotel Transfers",
+            "bestFor": "Tourists, business flyers, and families arriving at airports or railway terminals who need a direct, hassle-free ride to their hotel check-in desk",
+            "billingRule": "Fixed zone-based point-to-point fare locked upfront with live flight/train arrival tracking",
+            "inclusions": "Paging-board meet-and-greet, baggage loading assistance, clean AC sedan or SUV, and direct lobby porch drop-off"
+          },
+          {
+            "formatName": "Hotel Check-Out & Outstation Resort Transfers",
+            "bestFor": "Guests transitioning from city hotels to weekend retreats, hill-station resorts (Lonavala, Mahabaleshwar, Igatpuri, Rishikesh, Udaipur), or pilgrimage dharamshalas",
+            "billingRule": "Transparent one-way intercity drop or multi-day round-trip package based on destination distance",
+            "inclusions": "Spacious boot storage for multi-bag vacations, highway-experienced chauffeurs, and flexible check-out pickup timing"
+          },
+          {
+            "formatName": "Five-Star & Luxury Hotel Concierge Disposals",
+            "bestFor": "Guests staying at premium hospitality properties needing chauffeur-driven cars on standby for fine dining, city sightseeing, or evening galas",
+            "billingRule": "Half-day (4 Hrs / 40 Km) or full-day (8 Hrs / 80 Km) luxury disposal slabs with consolidated hotel-desk or corporate billing",
+            "inclusions": "Uniformed protocol-trained chauffeurs, Mercedes/BMW/Audi or Toyota Camry/Innova Hycross fleet, and priority valet staging"
+          },
+          {
+            "formatName": "Convention Hotel & Wedding Guest Shuttle Loops",
+            "bestFor": "Large groups staying across multiple partner hotels who need timed transfers to conference centers, banquet halls, or temple ghats",
+            "billingRule": "Custom multi-vehicle shuttle packages utilizing sedans, 12–26 seater Tempo Travellers, and AC luxury coaches",
+            "inclusions": "Dedicated hotel lobby transport coordinator, scheduled departure loops, and 24/7 dispatch support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Seamless Hospitality Coordination",
+        "title": "Lobby Staging, Luggage Handling & Check-Out Timing Guidelines",
+        "inclusionsTitle": "Hotel Porch Access, Valet Rules & Bell-Desk Coordination",
+        "inclusionsText": "Many five-star properties, heritage palaces, and busy city hotels enforce strict security screening and limited porch dwell times for commercial vehicles. Our chauffeurs coordinate directly with hotel security and bell-desk teams, staging vehicles in designated waiting bays and pulling up to the main lobby porch the moment your luggage is cleared for loading.",
+        "guidelinesTitle": "Check-In/Check-Out Buffers & Multi-Suitcase Vehicle Sizing",
+        "guidelinesText": "Standard hotel check-out windows (typically 11:00 AM to 12:00 PM) often coincide with peak mid-day city traffic, so scheduling your pickup 30 to 45 minutes ahead of onward flight or train connections prevents last-minute rush. When booking for families or international travelers carrying multiple large suitcases, upgrading from a compact sedan to an Innova Crysta, Ertiga, or Tempo Traveller keeps cabin seating uncluttered and comfortable."
+      }
+    }
+  },
+  "TwelveSeatTraveller": {
+    "meta": {
+      "title": "12 Seater Tempo Traveller Rental India | Luxury Pushback AC Van Hire",
+      "description": "Book a 12 seater AC Tempo Traveller with Mahakumbh Tours & Travels for family trips, pilgrimages, airport transfers, and corporate outings across India. Spacious pushback seats and roof carrier.",
+      "keywords": "12 Seater Tempo Traveller Rental, 12 Seat Traveller Hire India, Luxury 12 Seater Tempo Traveller, Tempo Traveller Outstation Rate, Family Group Cab 12 Seater"
+    },
+    "hero": {
+      "subTitle": "12+1 Executive Van",
+      "title": "12 Seat Traveller"
+    },
+    "content": {
+      "subTitle": "Force Tempo Traveller 12+1 AC",
+      "h1": "12 Seater Luxury Tempo Traveller Rental",
+      "statText": "12+1 Pushback AC Seating",
+      "descriptionBody": "Travel together without splitting your group across multiple cars. Mahakumbh Tours & Travels offers well-maintained 12-seater AC Force Tempo Travellers across India—featuring high-back pushback recliner seats, twin-blower roof air conditioning, a stand-up walk-through aisle, and a heavy-duty roof luggage carrier. Ideal for joint families, pilgrimage yatras, airport group pickups, and corporate team offsites.",
+      "servicesInclude": [
+        "12+1 High-Back Recliner Seats",
+        "Twin-Blower Roof AC",
+        "Heavy-Duty Roof Luggage Carrier",
+        "Outstation Family & Yatra Tours",
+        "8 Hr / 12 Hr Local Sightseeing",
+        "Airport Group Pickup & Drop"
+      ],
+      "slabSection": {
+        "subTitle": "Compact Group Mobility",
+        "title": "12 Seater Tempo Traveller Packages & Charter Plans",
+        "description": "Ideal for joint families, friend circles, pilgrimage groups, and corporate teams seeking spacious 1x1 or 2x1 pushback seating across India.",
+        "items": [
+          {
+            "formatName": "Outstation Multi-Day Family & Pilgrimage Tours",
+            "bestFor": "8 to 12 travelers on weekend getaways, hill-station holidays, or temple circuits (Trimbakeshwar–Shirdi, Ashtavinayak, Goa, Mahabaleshwar, Char Dham)",
+            "billingRule": "Transparent per-kilometer billing (typically with a 250–300 km calendar-day minimum) plus daily driver allowance",
+            "inclusions": "12+1 high-back pushback recliner seats, dual-blower roof AC, heavy-duty roof luggage carrier, and highway-experienced commercial chauffeur"
+          },
+          {
+            "formatName": "Local City Sightseeing & Full-Day Disposals",
+            "bestFor": "Full-day Nashik, Mumbai, or Pune sightseeing tours, family functions, and multi-stop group shopping or temple visits",
+            "billingRule": "Fixed 8 Hrs / 80 Km or 12 Hrs / 120 Km local charter slabs with clear extra-hour and extra-km overflow rates",
+            "inclusions": "Doorstep group pickup, wide walk-through cabin aisle, charging ports, LED music system, and fuel"
+          },
+          {
+            "formatName": "Airport & Railway Station Group Transfers",
+            "bestFor": "Families or visiting corporate delegations arriving together at Mumbai, Pune, or Nashik airports with 10 to 14 suitcases",
+            "billingRule": "Fixed point-to-point terminal transfer fare locked at booking with live flight/train arrival tracking",
+            "inclusions": "Paging-board exit-gate meet-and-greet, exterior roof carrier + rear boot loading, and direct hotel or home drop-off"
+          },
+          {
+            "formatName": "Corporate Offsites & Wedding Guest Shuttles",
+            "bestFor": "Executive team outings, industrial plant visits, and timed hotel-to-venue shuttles for wedding guests",
+            "billingRule": "Custom daily charter packages with 100% GST-compliant invoicing (SAC 9966) and consolidated trip logs",
+            "inclusions": "Uniformed chauffeur, sanitized leatherette/fabric upholstery, All India Tourist Permit compliance, and 24/7 dispatch support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Comfort & Capacity Guide",
+        "title": "12 Seater Cabin Layout, Luggage Space & Rental Guidelines",
+        "inclusionsTitle": "12+1 Seating Configuration, Cabin Comfort & Luggage Capacity",
+        "inclusionsText": "Built on Force Motors' monocoque body with a Mercedes-derived 2.6L CRDi diesel engine, the 12-seater Tempo Traveller (12 passengers + 1 driver) offers generous headroom to stand comfortably inside the aisle, individual pushback reclining seats with armrests, and dedicated roof AC vents for every row. A full group of 12 travelers typically carries 10 to 14 medium-to-large bags, which are accommodated cleanly using the rear luggage compartment combined with a tarpaulin-covered roof luggage carrier.",
+        "guidelinesTitle": "Commercial Tolls, Interstate Permits & Hill-Route Access",
+        "guidelinesText": "Compared to large 35–45 seater buses, the compact 3050mm–3350mm wheelbase of a 12-seater Tempo Traveller easily navigates narrow ghat roads, hill-station resorts, and inner temple lanes while delivering car-like ride stability. FASTag highway tolls, state border entry taxes (for interstate trips), parking fees, and night driving allowances are itemized transparently in your booking quote—and reserving 1 to 3 weeks ahead is recommended during peak wedding and holiday seasons."
+      }
+    }
+  },
+  "SeventeenSeatTraveller": {
+    "meta": {
+      "title": "17 Seater Tempo Traveller Rental India | Luxury 2x1 Pushback AC Van Hire",
+      "description": "Book a 17 seater AC Tempo Traveller with Mahakumbh Tours & Travels for pilgrimages, weddings, airport transfers, and corporate offsites across India. Spacious 2x1 recliner seats and roof carrier.",
+      "keywords": "17 Seater Tempo Traveller Rental, 17 Seat Traveller Hire India, Luxury 17 Seater Tempo Traveller, Tempo Traveller 3700WB Outstation Rate, Group Van 17 Seater"
+    },
+    "hero": {
+      "subTitle": "17+1 Group Coach",
+      "title": "17 Seat Traveller"
+    },
+    "content": {
+      "subTitle": "Force Tempo Traveller 17+1 AC",
+      "h1": "17 Seater Luxury Tempo Traveller Rental",
+      "statText": "17+1 Pushback AC Seating",
+      "descriptionBody": "Move medium-sized groups together in complete comfort without hiring multiple vehicles. Mahakumbh Tours & Travels offers well-maintained 17-seater AC Force Tempo Travellers (3700mm wheelbase) across India—featuring 2x1 high-back pushback recliner seats, twin-blower roof air conditioning, a stand-up walk-through aisle, and a heavy-duty roof luggage carrier. Ideal for extended family vacations, pilgrimage yatras, wedding guest shuttles, and corporate offsites.",
+      "servicesInclude": [
+        "17+1 High-Back Recliner Seats",
+        "Twin-Blower Roof AC",
+        "Roof Carrier & Rear Luggage Bay",
+        "Outstation Yatra & Family Tours",
+        "8 Hr / 12 Hr Local City Charters",
+        "Wedding & Airport Group Shuttles"
+      ],
+      "slabSection": {
+        "subTitle": "Mid-Size Group Mobility",
+        "title": "17 Seater Tempo Traveller Packages & Group Charter Plans",
+        "description": "Built on the extended 3700mm wheelbase Force Traveller platform with 2x1 high-back recliner seating, ideal for large family yatras, wedding logistics, and corporate delegations across India.",
+        "items": [
+          {
+            "formatName": "Outstation Multi-Day Pilgrimage & Family Yatras",
+            "bestFor": "13 to 17 travelers covering Jyotirlinga circuits, Ashtavinayak yatras, Char Dham, Goa, Rajasthan, or multi-day family holidays",
+            "billingRule": "Transparent per-kilometer outstation tariff (typically with a 250–300 km calendar-day minimum) plus daily driver allowance",
+            "inclusions": "17+1 high-back pushback recliner seats, twin-blower roof AC, heavy-duty tarpaulin-covered roof luggage carrier, and highway-experienced commercial chauffeur"
+          },
+          {
+            "formatName": "Local City Sightseeing & Event Day Disposals",
+            "bestFor": "Full-day Nashik, Mumbai, or Pune sightseeing tours, school/college excursions, and multi-stop group functions",
+            "billingRule": "Fixed 8 Hrs / 80 Km or 12 Hrs / 120 Km local charter slabs with clear extra-hour and extra-km overflow rates",
+            "inclusions": "Doorstep group pickup, wide stand-up walk-through aisle, individual charging ports, LED entertainment system, and fuel"
+          },
+          {
+            "formatName": "Wedding Guest Shuttles & Baraat Logistics",
+            "bestFor": "Synchronized airport/railway station pickups and hotel-to-venue loops for outstation wedding guests",
+            "billingRule": "Multi-day wedding charter packages with consolidated billing and dedicated ground transport coordination",
+            "inclusions": "Uniformed chauffeur, clean sanitized cabin, roof + rear compartment baggage capacity, and 24/7 dispatch support"
+          },
+          {
+            "formatName": "Corporate Offsites & Industrial Plant Visits",
+            "bestFor": "Departmental team retreats, MIDC/SEZ industrial delegations, and conference shuttle loops",
+            "billingRule": "Custom daily charter contracts with 100% GST-compliant invoicing (SAC 9966) and verified duty logs",
+            "inclusions": "All India Tourist Permit compliance, ABS with EBD safety braking, pre-cooled dual-blower AC cabin, and standby backup support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Cabin Specs & Route Guide",
+        "title": "17 Seater Dimensions, Luggage Capacity & Rental Guidelines",
+        "inclusionsTitle": "17+1 Seating Configuration, Cabin Dimensions & Luggage Space",
+        "inclusionsText": "Constructed on Force Motors' extended 3700mm wheelbase monocoque chassis (6235mm–6265mm overall length) powered by the Mercedes-derived FM 2.6 CRDi engine (114–115 hp, 350 Nm), the 17-seater Tempo Traveller (17 passengers + 1 driver) features a 2x1 high-back recliner seating layout, overhead parcel racks, and twin-blower roof AC vents across every row. A full group of 17 passengers typically carries 15 to 18 suitcases, which are stored cleanly using the rear luggage compartment paired with an external weather-protected roof luggage carrier.",
+        "guidelinesTitle": "Commercial Tolls, Interstate Permits & Hill-Route Maneuverability",
+        "guidelinesText": "Despite accommodating up to 17 passengers, the 1900mm–1925mm body width and 200mm ground clearance allow the 17-seater Tempo Traveller to reach hill-station resorts, ghat sections, and temple parking zones where full-size 45-seater buses face entry restrictions. FASTag highway tolls, interstate border entry taxes, parking charges, and night driver allowances are itemized transparently in your booking quote—and booking 2 to 3 weeks ahead is recommended during peak wedding and holiday seasons."
+      }
+    }
+  },
+  "TwentySeaterMiniBus": {
+    "meta": {
+      "title": "20 Seater Mini Bus Rental India | Luxury AC 2x1 Pushback Coach Hire",
+      "description": "Book a 20 seater AC mini bus with Mahakumbh Tours & Travels for pilgrimages, weddings, school trips, and corporate offsites across India. Spacious 2x1 recliner seats and ample luggage storage.",
+      "keywords": "20 Seater Mini Bus Rental, 20 Seat Tempo Traveller Hire India, Luxury 20 Seater AC Coach, Mini Bus Outstation Rate, Group Tour Bus 20 Seater"
+    },
+    "hero": {
+      "subTitle": "20+1 Luxury Mini Coach",
+      "title": "20 Seater Mini Bus"
+    },
+    "content": {
+      "subTitle": "20+1 AC Pushback Mini Coach",
+      "h1": "20 Seater AC Mini Bus & Luxury Coach Rental",
+      "statText": "20+1 Pushback AC Seating",
+      "descriptionBody": "Keep larger family groups, wedding parties, or corporate teams traveling together in a single spacious vehicle. Mahakumbh Tours & Travels provides well-maintained 20-seater AC mini buses across India—featuring 2x1 high-back pushback recliner seats, powerful roof-ducted air conditioning, a full stand-up aisle, and generous luggage storage. Ideal for multi-day pilgrimages, wedding guest shuttles, school excursions, and corporate offsites.",
+      "servicesInclude": [
+        "20+1 High-Back Recliner Seats",
+        "Roof-Ducted Dual-Blower AC",
+        "Rear Boot & Roof Luggage Storage",
+        "Outstation Yatra & Group Tours",
+        "8 Hr / 12 Hr Local City Charters",
+        "Wedding & Corporate Shuttles"
+      ],
+      "slabSection": {
+        "subTitle": "Large-Group Coach Mobility",
+        "title": "20 Seater AC Mini Bus Packages & Group Charter Plans",
+        "description": "Built on extended Force Traveller 20-seater (4020mm wheelbase) and BharatBenz/Eicher 2x1 mini-coach platforms, ideal for extended family yatras, wedding convoys, educational excursions, and corporate offsites across India.",
+        "items": [
+          {
+            "formatName": "Outstation Multi-Day Pilgrimage & Family Group Tours",
+            "bestFor": "16 to 20 travelers embarking on multi-day temple yatras (Jyotirlinga circuits, Ashtavinayak, Char Dham, Tirupati), Goa holidays, or Rajasthan heritage tours",
+            "billingRule": "Transparent per-kilometer outstation tariff (typically with a 250–300 km calendar-day minimum) plus daily driver and helper allowance",
+            "inclusions": "20+1 high-back pushback recliner seats, powerful roof-mounted AC, heavy-duty luggage boot + roof carrier, and highway-experienced commercial chauffeur"
+          },
+          {
+            "formatName": "Local City Sightseeing & Full-Day Event Charters",
+            "bestFor": "Full-day Nashik, Mumbai, or Pune group sightseeing, school/college field trips, and multi-stop community or religious gatherings",
+            "billingRule": "Fixed 8 Hrs / 80 Km or 12 Hrs / 120 Km local charter slabs with clear extra-hour and extra-km overflow rates",
+            "inclusions": "Doorstep group pickup, wide stand-up center aisle, PA microphone system, LED entertainment screen, and fuel"
+          },
+          {
+            "formatName": "Destination Wedding & Baraat Guest Shuttles",
+            "bestFor": "Synchronized airport/railway station arrivals and hotel-to-venue loops for 18 to 20 wedding guests traveling with heavy suitcases",
+            "billingRule": "Multi-day wedding fleet packages with consolidated billing and dedicated ground transport coordination",
+            "inclusions": "Uniformed chauffeur, sanitized pushback seating, dedicated rear luggage hold, and 24/7 dispatch support"
+          },
+          {
+            "formatName": "Corporate Offsites, Plant Visits & MICE Shuttles",
+            "bestFor": "Departmental retreats, MIDC/SEZ industrial delegations, and conference hotel-to-convention-center shuttle loops",
+            "billingRule": "Custom daily charter contracts with GST-compliant invoicing (SAC 9966) and verified trip duty logs",
+            "inclusions": "All India Tourist Permit compliance, ABS/air-braking safety systems, pre-cooled AC cabin, and standby backup support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Fleet Specs & Route Guide",
+        "title": "20 Seater Cabin Dimensions, Luggage Capacity & Rental Guidelines",
+        "inclusionsTitle": "20+1 Seating Configuration, Ride Comfort & Luggage Storage",
+        "inclusionsText": "Available in both the 4020mm long-wheelbase Force Traveller 20-seater (2x1 recliner layout) and compact luxury mini-coach configurations (20 passengers + 1 driver), this vehicle offers full standing headroom, individual armrests, reading lights, and uniform roof-ducted air conditioning across every row. A full group of 20 travelers typically carries 18 to 22 suitcases, accommodated cleanly across the rear luggage compartment and weather-protected external carrier.",
+        "guidelinesTitle": "Commercial Road Taxes, Interstate Permits & Route Planning",
+        "guidelinesText": "Because a 20-seater mini bus falls under the heavier commercial passenger-vehicle tax slab compared to 12-seater vans, interstate border taxes, FASTag highway tolls, parking fees, and daily driver/cleaner allowances are itemized upfront in your charter quote. While the 20-seater navigates state highways and major pilgrimage towns smoothly, narrow inner-city temple lanes may require drop-offs at designated tourist bus bays—and reserving 2 to 4 weeks ahead is recommended during peak wedding and holiday seasons."
+      }
+    }
+  },
+  "LuxuryCoach": {
+    "meta": {
+      "title": "Luxury Coach Rental India | Volvo, BharatBenz & AC Bus Charter Hire",
+      "description": "Book 27 to 50+ seater AC luxury coaches with Mahakumbh Tours & Travels for corporate conventions, destination weddings, and Pan-India pilgrimage tours. Air-suspension comfort and large luggage bays.",
+      "keywords": "Luxury Coach Rental India, Volvo Bus Hire, BharatBenz AC Coach Charter, 45 Seater Luxury Bus Rental, Wedding Guest Bus Hire, MICE Conference Bus"
+    },
+    "hero": {
+      "subTitle": "27 to 50+ Seater Fleet",
+      "title": "Luxury Coach"
+    },
+    "content": {
+      "subTitle": "Volvo, Scania & BharatBenz AC Coaches",
+      "h1": "Luxury AC Coach & Charter Bus Rental Services",
+      "statText": "Air-Suspension Luxury Coaches",
+      "descriptionBody": "Move large delegations, wedding guests, or pilgrimage groups across India in first-class highway comfort. Mahakumbh Tours & Travels provides 27 to 50+ seater air-conditioned luxury coaches across Volvo, Scania, BharatBenz, and Eicher platforms—featuring pneumatic air suspension, 2x2 plush pushback reclining seats, climate-controlled cabin ducts, PA systems, and cavernous undercarriage luggage holds.",
+      "servicesInclude": [
+        "27 to 50+ Seater AC Coaches",
+        "Pneumatic Air-Suspension Ride",
+        "2x2 Plush Pushback Recliners",
+        "Undercarriage Luggage Bays",
+        "MICE & Wedding Fleet Charters",
+        "Pan-India Tourist Permit"
+      ],
+      "slabSection": {
+        "subTitle": "Executive & Mega-Group Coach Mobility",
+        "title": "Luxury Volvo, BharatBenz & Scania Coach Charter Plans",
+        "description": "Built on air-suspension 27 to 50+ seater luxury coach platforms with 2x2 plush reclining seats, individual AC louvers, and massive undercarriage luggage bays for long-distance tours, MICE conventions, and destination weddings across India.",
+        "items": [
+          {
+            "formatName": "Multi-Day Pan-India Pilgrimage & Heritage Tours",
+            "bestFor": "25 to 50+ travelers embarking on extended Jyotirlinga yatras, Char Dham circuits, South India temple tours, Rajasthan heritage expeditions, or Kumbh Mela group journeys",
+            "billingRule": "Transparent per-kilometer outstation tariff (typically with a 250–300 km calendar-day minimum) plus daily driver and cleaner allowance",
+            "inclusions": "2x2 high-back pushback recliner seats with calf support, climate-controlled roof AC, cavernous underfloor luggage holds, and two-driver highway rotation for long routes"
+          },
+          {
+            "formatName": "Corporate Conventions, MICE Summits & Team Offsites",
+            "bestFor": "Large corporate delegations, annual general meetings, dealer conferences, and multi-bus hotel-to-convention-center shuttle loops",
+            "billingRule": "Custom daily or multi-day event charter contracts with 100% GST-compliant invoicing (SAC 9966) and verified duty logs",
+            "inclusions": "Uniformed crew, PA microphone system, overhead reading lights, USB charging ports, on-site dispatch supervisor, and standby backup support"
+          },
+          {
+            "formatName": "Destination Wedding Baraat & VIP Guest Convoys",
+            "bestFor": "Synchronized airport/railway station arrivals and hotel-to-venue transfers for 30 to 50+ wedding guests traveling with heavy trousseau and suitcases",
+            "billingRule": "All-inclusive multi-day wedding charter packages with consolidated billing and dedicated ground transport coordination",
+            "inclusions": "Tinted panoramic glass windows, air-suspension smooth ride, dedicated under-chassis baggage bay, and 24/7 dispatch assistance"
+          },
+          {
+            "formatName": "Full-Day City Sightseeing & Educational Expeditions",
+            "bestFor": "Full-day Nashik, Mumbai, or Pune group tours, university study trips, and diplomatic or cultural delegations",
+            "billingRule": "Fixed 8 Hrs / 80 Km or 12 Hrs / 120 Km local charter slabs with transparent extra-hour and extra-km overflow rates",
+            "inclusions": "Doorstep group pickup, wide center aisle, LED infotainment screens, microphone announcements, and fuel"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Heavy-Coach Specs & Route Guide",
+        "title": "Luxury Coach Amenities, Undercarriage Luggage & Permit Guidelines",
+        "inclusionsTitle": "2x2 Air-Suspension Comfort, Cabin Amenities & Undercarriage Luggage",
+        "inclusionsText": "Available in 27-seater, 35-seater, 41-seater, 45-seater, and 49/53-seater configurations across Volvo, Scania, BharatBenz, and Eicher luxury platforms, each coach features pneumatic air suspension for fatigue-free highway travel, wide 2x2 reclining seats with armrests, personal AC louvers, reading lamps, and PA sound systems. Unlike smaller vans that rely on roof carriers, full-size luxury coaches feature lockable, weather-sealed underfloor luggage bays capable of storing 40 to 60+ large suitcases safely.",
+        "guidelinesTitle": "Interstate Commercial Taxes, Heavy-Vehicle Tolls & Last-Mile Access",
+        "guidelinesText": "Full-size luxury coaches fall under the heavy commercial passenger-vehicle tax category, so interstate border entry taxes, multi-axle FASTag highway tolls, parking fees, and daily driver/helper allowances are itemized upfront in your charter quote. Because 40 to 50+ seater coaches require wide turning radii and designated heavy-vehicle parking bays at hill stations or historic temple towns, our route planners coordinate last-mile feeder shuttles whenever inner-lane restrictions apply—and booking 3 to 4 weeks ahead is recommended during peak wedding and holiday seasons."
+      }
+    }
+  },
+  "AcNonAcBuses": {
+    "meta": {
+      "title": "AC & Non-AC Bus Rental India | 27 to 56 Seater Group Bus Charter Hire",
+      "description": "Book affordable AC and Non-AC buses across India with Mahakumbh Tours & Travels. Hire 27 to 56 seater coaches for weddings, pilgrimages, school excursions, and corporate staff transport.",
+      "keywords": "AC Non AC Bus Rental India, Bus Hire for Marriage, 45 Seater Non AC Bus Rate, 35 Seater AC Bus Charter, School Excursion Bus Hire, Staff Shuttle Bus Rental"
+    },
+    "hero": {
+      "subTitle": "27 to 56 Seater Fleet",
+      "title": "AC & Non-AC Buses"
+    },
+    "content": {
+      "subTitle": "Economy & Luxury Charter Buses",
+      "h1": "AC & Non-AC Bus Rental Services",
+      "statText": "27 to 56 Seater Bus Fleet",
+      "descriptionBody": "Whether you need a climate-controlled luxury coach for a long-distance pilgrimage or an economical high-capacity Non-AC bus for local wedding shuttles and school trips, Mahakumbh Tours & Travels offers well-maintained 27 to 56 seater buses across India. Backed by experienced commercial crews, All India and state tourist permits, and transparent charter billing, we match the right bus configuration to your group size and budget.",
+      "servicesInclude": [
+        "27 to 50+ Seater AC Coaches",
+        "32 to 56 Seater Non-AC Buses",
+        "Wedding & Yatra Group Charters",
+        "School & College Excursion Buses",
+        "Monthly Industrial Staff Shuttles",
+        "GST-Compliant Charter Billing"
+      ],
+      "slabSection": {
+        "subTitle": "Budget & Executive Group Transit",
+        "title": "AC & Non-AC Bus Rental Plans (27 to 56 Seater Fleet)",
+        "description": "Flexible fleet options ranging from economical Non-AC high-back buses to climate-controlled AC coaches for pilgrimages, weddings, factory shifts, and educational tours across India.",
+        "items": [
+          {
+            "formatName": "AC Luxury & Semi-Deluxe Coaches (27 to 50+ Seater)",
+            "bestFor": "Multi-day Pan-India pilgrimage yatras, outstation wedding guest transfers, corporate offsites, and summer or long-distance highway tours",
+            "billingRule": "Per-kilometer outstation tariff (typically with a 250–300 km calendar-day minimum) or 8-hour / 12-hour local charter slabs plus daily crew allowance",
+            "inclusions": "Roof-ducted climate control, 2x2 pushback reclining seats, tinted panoramic windows, undercarriage luggage holds, and highway-experienced commercial driver"
+          },
+          {
+            "formatName": "Non-AC Economy & High-Back Charter Buses (32 to 56 Seater)",
+            "bestFor": "Budget-conscious community yatras, local wedding baraat shuttles, agricultural or village group tours, and short-distance regional transfers",
+            "billingRule": "Cost-effective per-kilometer running rate or fixed local half-day / full-day charter package with transparent crew batta",
+            "inclusions": "Cushioned 2x2 or 3x2 high-back seats, wide sliding ventilation windows, roof luggage carrier + rear boot, and experienced commercial crew"
+          },
+          {
+            "formatName": "School, College & Institutional Excursion Buses",
+            "bestFor": "Educational field trips, industrial training visits, sports tournaments, and NCC/NSS student camps requiring reliable multi-bus coordination",
+            "billingRule": "Institutional day-charter or per-trip packages with GST-compliant invoicing (SAC 9966) and verified route permits",
+            "inclusions": "First-aid kit, fire extinguisher, speed-governor compliance, experienced school-route drivers, and 24/7 dispatch monitoring"
+          },
+          {
+            "formatName": "Industrial Staff & Shift Shuttle Contracts (AC & Non-AC)",
+            "bestFor": "Daily employee pick-up and drop-off routes for factories, MIDC/SEZ manufacturing plants, and construction or project sites",
+            "billingRule": "Monthly wet-lease retainer contracts tailored to shift timings, route kilometers, and seating capacity",
+            "inclusions": "Dedicated bus and uniformed crew, GPS route tracking, preventive maintenance coverage, and guaranteed standby replacement support"
+          }
+        ]
+      },
+      "editorialSplit": {
+        "subTitle": "Fleet Selection & Compliance",
+        "title": "Choosing AC vs. Non-AC Buses, Baggage Storage & Tax Guidelines",
+        "inclusionsTitle": "Seating Layouts (2x2 vs. 3x2), Climate Comfort & Luggage Capacity",
+        "inclusionsText": "AC buses typically feature 2x2 pushback reclining seats with sealed tinted glass and enclosed underfloor luggage bays, making them well-suited for highway travel over 150 km or warm-weather journeys. Non-AC buses are available in both 2x2 high-back and higher-capacity 3x2 layouts with large sliding windows and heavy-duty roof carriers, offering substantially lower per-seat charter costs for short local shuttles, monsoon/winter outings, or large community groups.",
+        "guidelinesTitle": "Commercial Road Taxes, Interstate Permits & Booking Lead Time",
+        "guidelinesText": "Commercial bus charters incur state border entry taxes (for interstate routes), multi-axle FASTag highway tolls, municipal parking fees, and daily driver/cleaner allowances, all itemized clearly in your booking quote. Because 35 to 56 seater AC and Non-AC buses experience heavy seasonal demand during wedding muhurat dates, school excursion months, and Kumbh Mela periods, reserving 2 to 4 weeks in advance secures your preferred seating configuration and fleet count."
+      }
     }
   },
   "FaqPage": {

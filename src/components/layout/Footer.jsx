@@ -5,7 +5,7 @@ import { Link } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { NAV_LINKS } from "@/lib/constants";
-import { Col, Row } from "react-bootstrap";
+import { Col, Container, Row } from "react-bootstrap";
 
 import "../../styles/footer.scss";
 import "../../assets/scss/main.scss";
@@ -69,8 +69,8 @@ const Footer = () => {
   // next-intl का उपयोग करके डिक्शनरी हुक को बाइंड किया
   const t = useTranslations("Footer");
   const tNavbar = useTranslations("Navbar");
-
   const currentYear = new Date().getFullYear();
+  const secondaryServices = t.raw("servicesList2") || [];
 
   return (
     <footer id="contact" className="custom-footer position-relative text-white">
@@ -319,6 +319,22 @@ const Footer = () => {
           </Col>
         </Row>
       </div>
+
+      {/* Secondary Services Link Row (from servicesList2) */}
+      <Container>
+        <ul className="services-link d-flex flex-row flex-wrap gap-2 list-unstyled pb-2 pb-md-3">
+          {secondaryServices.map((service) => (
+            <li key={service.slug}>
+              <Link
+                href={`/services/${service.slug}`}
+                className="footer-link text-decoration-none hover:underline"
+              >
+                {service.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Container>
 
       {/* Bottom Copyright Status Panel */}
       <div className="footer-bottom">

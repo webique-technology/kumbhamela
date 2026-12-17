@@ -1287,3 +1287,218 @@
         border-left: 4px solid #f37021;
     }
 }
+
+/* ==========================================================================
+   Shared Service Detail Sections Stylesheet (Reusable across all 17+ pages)
+   Prefix: .svc-*
+   ========================================================================== */
+
+.svc-section {
+    background-color: #ffffff;
+    position: relative;
+
+    &.svc-section-warm {
+        background-color: #fff9f4;
+        border-top: 1px solid #ffe5d0;
+        border-bottom: 1px solid #ffe5d0;
+    }
+
+    /* Section Header Typography */
+    .svc-kicker {
+        font-size: 13.5px;
+        font-weight: 700;
+        color: #f37021;
+        letter-spacing: 0.7px;
+        text-transform: uppercase;
+        background-color: #fff1e6;
+        padding: 5px 14px;
+        border-radius: 50px;
+    }
+
+    .svc-heading {
+        font-size: clamp(24px, 3vw, 35px);
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.25;
+    }
+
+    .svc-lead {
+        font-size: 15.5px;
+        line-height: 1.68;
+        color: #555555;
+    }
+
+    /* Common Card & Item Typography */
+    .svc-item-title {
+        font-size: 17.5px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+    }
+
+    .svc-item-text {
+        font-size: 14.5px;
+        line-height: 1.68;
+        color: #4f4f4f;
+    }
+
+    /* Pattern A: Top-Accent Service / Package Slab Card */
+    .svc-slab-card {
+        background: #ffffff;
+        border: 1px solid #ececec;
+        border-top: 4px solid #f37021;
+        border-radius: 12px;
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.04);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(243, 112, 33, 0.12);
+        }
+
+        .svc-num-badge {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background-color: #fff1e6;
+            color: #f37021;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .svc-meta-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                display: flex;
+                align-items: flex-start;
+                gap: 10px;
+                font-size: 14.25px;
+                line-height: 1.6;
+                color: #4a4a4a;
+
+                strong {
+                    color: #1a1a1a;
+                    font-weight: 600;
+                }
+            }
+
+            .svc-dot {
+                flex-shrink: 0;
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background-color: #f37021;
+                margin-top: 8px;
+            }
+        }
+    }
+
+    /* Pattern B: Rule / Policy / Transparency Card */
+    .svc-rule-card {
+        background: #ffffff;
+        border: 1px solid #eaeaea;
+        border-left: 4px solid #f37021;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover {
+            border-color: #f37021;
+            box-shadow: 0 8px 24px rgba(243, 112, 33, 0.09);
+        }
+
+        .svc-icon-pill {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #fff0e5;
+            color: #f37021;
+            font-weight: 700;
+            font-size: 14px;
+
+            &.svc-icon-success {
+                background-color: #e8f7ee;
+                color: #198754;
+            }
+        }
+    }
+
+    /* Pattern C: Sticky Split Layout (For Step-by-Step or Rules Lists) */
+    .svc-sticky-aside {
+        @media (min-width: 992px) {
+            position: sticky;
+            top: 100px;
+        }
+    }
+
+    .svc-step-row {
+        background: #ffffff;
+        border: 1px solid #eadfd6;
+        border-left: 4px solid #f37021;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover {
+            transform: translateX(4px);
+            box-shadow: 0 8px 22px rgba(243, 112, 33, 0.1);
+        }
+
+        .svc-step-num {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background-color: #f37021;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 14px;
+        }
+    }
+
+    /* Pattern D: Editorial Narrative Chapters & Splits (No Cards) */
+    .svc-editorial-chapter {
+        border-bottom: 1px solid #ececec;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        .svc-chapter-index {
+            font-size: 13px;
+            font-weight: 700;
+            color: #f37021;
+            letter-spacing: 1px;
+        }
+
+        .svc-chapter-heading {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a1a1a;
+            line-height: 1.35;
+        }
+    }
+
+    .svc-editorial-divider {
+        @media (min-width: 992px) {
+            border-right: 1px solid #e6e6e6;
+        }
+
+        @media (max-width: 991px) {
+            padding-bottom: 24px;
+            border-bottom: 1px solid #ececec;
+        }
+    }
+
+    .svc-accent-heading {
+        font-size: 20px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.35;
+        padding-left: 14px;
+        border-left: 4px solid #f37021;
+    }
+}
