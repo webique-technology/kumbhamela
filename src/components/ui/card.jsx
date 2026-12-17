@@ -291,20 +291,15 @@ export const RentalCarCard = ({ car, onBook }) => {
   return (
     <div className="card rental-car-card h-100 border-0 shadow-sm overflow-hidden">
       {/* Image Container with Overlay */}
-      <div className="position-relative overflow-hidden">
+      <div className="car-img-wrapper position-relative overflow-hidden">
         {car?.car_image_url ? (
           <img
             src={imageUrl(car.car_image_url)}
             alt={car.name}
-            width={200}
-            height={200}
-            className="card-img-top-car img-fluid transition-transform"
+            className="card-img-top-car img-fluid"
           />
         ) : (
-          <div
-            style={{ width: "100%", height: "200px" }}
-            className="card-img-top-car bg-light"
-          />
+          <div className="w-100 h-100 bg-light" />
         )}
         <div className="position-absolute z-3 top-0 end-0 m-3">
           <WhatsAppCardDataShareBtn data={car} type="car" mode="icon" />
@@ -337,7 +332,7 @@ export const RentalCarCard = ({ car, onBook }) => {
         <div className="d-flex align-items-center justify-content-between mt-auto border-top pt-3">
           <div className="d-flex align-items-end">
             <span className="h4 fw-bold text-brand-orange mb-0">
-              {car.base_price}
+              {/* {car.base_price} */} On Request
             </span>
             &nbsp;/&nbsp;
             <small className="text-muted d-block smaller mb-1">per km</small>
