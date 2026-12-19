@@ -223,7 +223,7 @@ const Footer = () => {
                 <li className="d-flex mb-3">
                   <MapPin size={18} className="me-2 mt-1 icon flex-shrink-0" />
                   <a
-                    href="https://maps.app.goo.gl/jmXZeK4ETp27DPaq9"
+                    href="https://maps.app.goo.gl/7U1Gr18yvi3yMtvn8"
                     target="_blank"
                     className="footer-link d-block"
                   >
@@ -247,6 +247,11 @@ const Footer = () => {
                     >
                       kumbhtourstravels@gmail.com
                     </a>
+                  </div>
+                </li>
+                <li className="d-flex align-items-center">
+                  <Mail size={18} className="me-2 mt-1 icon" />
+                  <div className="d-flex flex-column">
                     <a
                       href="mailto:mahakumbhtourstravels@gmail.com"
                       className="footer-link"

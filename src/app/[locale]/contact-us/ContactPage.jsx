@@ -17,7 +17,7 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL;
 const branchesStaticData = [
     {
         id: "nashik",
-        branchURL: "https://maps.app.goo.gl/TTi5tkQyDZmHWpkR7",
+        branchURL: "https://maps.app.goo.gl/7U1Gr18yvi3yMtvn8",
         branchPhone: "7507778088",
     },
     {
