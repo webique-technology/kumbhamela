@@ -293,7 +293,7 @@
     "quickLinks": "Quick Links",
     "otherServices": "Other Services We Offer:",
     "contactInfo": "Contact Information",
-    "address": "Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Panchavati , Nashik, Maharashtra 422003",
+    "address": "Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Makhmalabad,Panchavati Nashik, Maharashtra 422003",
     "rightsReserved": "© {year} Mahakumbh Tours & Travels. All rights reserved.",
     "developedBy": "Design and Developed by",
     "servicesList": {
@@ -1005,19 +1005,23 @@
     "Branches": {
       "nashik": {
         "city": "Nashik",
-        "address": "Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Panchavati , Nashik, Maharashtra 422003"
+        "address": "Office Shop No 11, NYSA Business Centre, Makhmalabad Rd, Ghadge Nagar, Makhmalabad,Panchavati Nashik, Maharashtra 422003"
       },
       "pune": {
         "city": "Pune",
-        "address": "2nd Floor, Pride Icon, Baner Road, Pune, Maharashtra 411045"
+        "address": "Sr No 215, Lane No 8, Ganganagar, Bhekrai Nagar, Phursungi, Pune, Maharashtra 412308"
       },
       "shirdi": {
         "city": "Shirdi",
-        "address": "Sai Plaza Complex, Near Temple Road, Shirdi, Maharashtra 423109"
+        "address": "Sai Ashram Opp, Hotel Swami Narayan, Ahilya Nagar - Manmad Road, Shirdi, Maharashtra 423109"
       },
       "mumbai": {
         "city": "Mumbai",
-        "address": "Plot No. 12, CIDCO Area, Chatrapati Sambhaji Nagar, Maharashtra 431001"
+        "address": "127/4 m.n rd, Sonapur Ln, Kurla West, Airport Rd Mumbai, Maharashtra 400070"
+      },
+      "sambhajiNagar": {
+        "city": "Chh. Sambhaji Nagar",
+        "address": "Bajrang Nagar, Plot no. 106, behind Hotel Kale bandhu, Chikalthana, Chhatrapati Sambhajinagar, Maharashtra 431007"
       }
     }
   },

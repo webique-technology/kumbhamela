@@ -17,23 +17,28 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL;
 const branchesStaticData = [
     {
         id: "nashik",
-        branchURL: "https://maps.app.goo.gl/jmXZeK4ETp27DPaq9",
+        branchURL: "https://maps.app.goo.gl/TTi5tkQyDZmHWpkR7",
         branchPhone: "7507778088",
     },
     {
         id: "pune",
-        branchURL: "https://maps.app.goo.gl/8vsyB8s35RR1vdKYA",
+        branchURL: "https://maps.app.goo.gl/U69WJb6owtqXzC847",
         branchPhone: "7507778075",
     },
     {
         id: "shirdi",
-        branchURL: "https://maps.app.goo.gl/d1AJ7ZNXwKnwTNdU9",
+        branchURL: "https://maps.app.goo.gl/s2R58da3cAqx6E499",
         branchPhone: "7507778095",
     },
     {
         id: "mumbai",
-        branchURL: "https://maps.app.goo.gl/VjmYdzxR6WM3bt1V8",
+        branchURL: "https://maps.app.goo.gl/LQFm5HGPU32JebuB6",
         branchPhone: "7507778085",
+    },
+    {
+        id: "sambhajiNagar",
+        branchURL: "https://maps.app.goo.gl/atoDg5adCdJcZia69",
+        branchPhone: "7507778099",
     },
 ];
 
@@ -267,7 +272,7 @@ const ContactUsPage = () => {
                                         </Link>
 
                                         {/* Fires real device phone call dialer hook */}
-                                        <Link href={`tel:${branch.branchPhone}`} className="text-decoration-none branch-info">
+                                        <Link href={`tel:+91${branch.branchPhone}`} className="text-decoration-none branch-info">
                                             <Phone size={18} className="primery-color" />
                                             <span className="text-dark">{branch.branchPhone}</span>
                                         </Link>
